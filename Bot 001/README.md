@@ -67,6 +67,7 @@ El proxy local (`proxy_forwarder.py`) se ejecuta dentro del runner de GitHub Act
 | fecha_cita | **TEXT** | Fecha de cita — se guarda CRUDA porque el TMS le han metido basura (zonas Z_CIU/ZONA 10-0, teléfonos, ciudades; 0 % fechas válidas hasta 2026-07). Cuando la operación digite fechas reales llegará `YYYY-MM-DD` y se podrá tipar/migrar |
 | fecha_entrega | DATE | Fecha real de entrega |
 | fecha_digitalizacion | DATE | Fecha de digitalización |
+| hora_llegada | TEXT | Hora de llegada del vehículo del reporte (` Hora  Llegada `, 2026-12-18: la usa el OT para juzgar la **franja horaria** de las citas de /CitasEntrega; históricos en NULL — las guías viejas se juzgan solo por fecha) |
 | ciudad_origen | TEXT | Ciudad de origen (2026-10-31: la necesita el OT real — ST por recolección se calcula desde el ORIGEN) |
 | departamento_origen | TEXT | Departamento de origen (2026-10-31) |
 | departamento_destino | TEXT | Departamento de destino (2026-10-31: desambigua municipios repetidos como ARMENIA) |
@@ -88,6 +89,7 @@ Cuando una guía ya existe en la base y su estado NO es `ENTREGADO`, se actualiz
 - **placa** (2026-10-30: una guía puede re-expedirse con otro vehículo)
 - **ciudad_origen / departamento_origen / departamento_destino / fecha_carga** (2026-10-31: estables, pero en la lista para que RE-CORRER un rango histórico llene las filas existentes — backfill)
 - **ciudad_destino** (2026-11-20: Siscore puede corregir el destino después de emitida la guía; antes solo se escribía al insertar)
+- **hora_llegada** (2026-12-18: se llena al entregarse la guía — OT por franja horaria; re-correr el rango la backfillea)
 
 ### Backfill de las columnas nuevas (2026-10-31)
 

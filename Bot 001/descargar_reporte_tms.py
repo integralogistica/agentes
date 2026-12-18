@@ -76,6 +76,10 @@ COLUMNAS = {
     " Fecha  Cita ":                     "fecha_cita",
     " Fecha  Entrega ":                  "fecha_entrega",
     " Fecha  Digitalizacion ":           "fecha_digitalizacion",
+    # (2026-12-18) Hora de llegada del vehículo: la necesita el OT para juzgar
+    # la FRANJA HORARIA de las citas registradas en /CitasEntrega. TEXT crudo
+    # igual que fecha_cita (no se tipa) — el backend la parsea defensivamente.
+    " Hora  Llegada ":                   "hora_llegada",
     # (2026-10-31) Origen/dpto completos + fecha de carga: los necesita el OT
     # real (servicio técnico por RECOLECCIÓN usa la ciudad ORIGEN; el caso EN
     # ACONDICIONAMIENTO cuenta la promesa desde la fecha de CARGA).
@@ -100,10 +104,11 @@ COLUMNAS_FECHA = {"fecha_emision", "fecha_preferente", "fecha_entrega", "fecha_d
 # ciudad_destino incluida 2026-11-20: Siscore puede CORREGIR el destino después
 # de emitida la guía — antes solo se escribía al INSERT y una corrección del TMS
 # quedaba ignorada para siempre.
+# hora_llegada incluida 2026-12-18: se llena al entregarse la guía (OT franja).
 CAMPOS_ACTUALIZAR = [
     "estado", "novedad", "fecha_entrega", "enlace_imagen", "fecha_cita", "placa",
     "ciudad_origen", "departamento_origen", "departamento_destino", "fecha_carga",
-    "ciudad_destino",
+    "ciudad_destino", "hora_llegada",
 ]
 
 # Maximo de dias hacia atras para consultar pendientes (para no demorar demasiado)
@@ -540,6 +545,9 @@ def crear_tabla_si_no_existe(cur):
     cur.execute('ALTER TABLE informe_guias_tms ADD COLUMN IF NOT EXISTS "departamento_origen" TEXT;')
     cur.execute('ALTER TABLE informe_guias_tms ADD COLUMN IF NOT EXISTS "departamento_destino" TEXT;')
     cur.execute('ALTER TABLE informe_guias_tms ADD COLUMN IF NOT EXISTS "fecha_carga" DATE;')
+    # (2026-12-18) Hora de llegada del vehículo — OT por franja horaria de la cita.
+    # TEXT: puede venir con basura; el histórico queda NULL hasta re-correr rango.
+    cur.execute('ALTER TABLE informe_guias_tms ADD COLUMN IF NOT EXISTS "hora_llegada" TEXT;')
     log.info("Tabla informe_guias_tms lista")
 
 
