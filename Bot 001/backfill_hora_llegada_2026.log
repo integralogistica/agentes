@@ -1,0 +1,970 @@
+2026-12-22 10:47:03,012 [INFO] BACKFILL hora_llegada 2026-03-25 -> 2026-12-22 en trozos de 15 dias (emision)
+2026-12-22 10:47:03,016 [INFO] == Trozo 1/19: 2026-03-25 a 2026-04-08 ==============================
+2026-12-22 10:47:04,877 [INFO] Iniciando sesion en el TMS...
+2026-12-22 10:47:10,836 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 10:47:10,867 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 10:47:10,891 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 10:47:10,917 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 10:47:16,111 [INFO] Sesion iniciada
+2026-12-22 10:47:16,111 [INFO] Navegando al informe general...
+2026-12-22 10:47:16,111 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 10:47:16,544 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 10:47:18,544 [INFO] Buscando: 'Avanzada'
+2026-12-22 10:47:18,983 [INFO] OK -> 'Avanzada'
+2026-12-22 10:47:20,984 [INFO] Buscando: 'Informe General'
+2026-12-22 10:47:21,463 [INFO] OK -> 'Informe General'
+2026-12-22 10:47:24,464 [INFO] Ventana de Informe General abierta
+2026-12-22 10:47:26,474 [INFO] Seteando fechas: 2026-03-25 a 2026-04-08
+2026-12-22 10:47:31,656 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 10:48:19,656 [INFO] Buscando boton de descarga...
+2026-12-22 10:48:20,506 [INFO] Descarga iniciada
+2026-12-22 10:48:20,507 [INFO] Esperando descarga...
+2026-12-22 10:49:26,610 [INFO] Descargado: Informe_General.csv
+2026-12-22 10:49:34,462 [INFO] Filtradas 96287 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 10:49:34,470 [INFO] Filtradas 2396 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 10:49:34,486 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 10:49:38,448 [INFO] Filtradas 96287 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 10:49:38,458 [INFO] Filtradas 2396 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 10:49:38,469 [INFO] Procesando 7313 filas del CSV
+2026-12-22 10:49:38,469 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 10:49:39,861 [INFO] Tabla informe_guias_tms lista
+2026-12-22 10:49:40,228 [INFO] Enviando 7313 filas en 8 lotes de 1000...
+2026-12-22 10:49:43,092 [INFO] Lote 1/8 completado (1000 filas)
+2026-12-22 10:49:45,862 [INFO] Lote 2/8 completado (1000 filas)
+2026-12-22 10:49:47,864 [INFO] Lote 3/8 completado (1000 filas)
+2026-12-22 10:49:50,166 [INFO] Lote 4/8 completado (1000 filas)
+2026-12-22 10:49:53,664 [INFO] Lote 5/8 completado (1000 filas)
+2026-12-22 10:49:56,305 [INFO] Lote 6/8 completado (1000 filas)
+2026-12-22 10:49:58,963 [INFO] Lote 7/8 completado (1000 filas)
+2026-12-22 10:50:00,574 [INFO] Lote 8/8 completado (313 filas)
+2026-12-22 10:50:09,371 [INFO] Procesadas 7313 filas en 8 lotes
+2026-12-22 10:50:09,372 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16463
+2026-12-22 10:50:09,379 [INFO] Trozo 1 OK: 7300 guias con hora, 5836 horas corregidas (acumulado: 5836)
+2026-12-22 10:50:09,380 [INFO] == Trozo 2/19: 2026-04-09 a 2026-04-23 ==============================
+2026-12-22 10:50:11,499 [INFO] Iniciando sesion en el TMS...
+2026-12-22 10:50:17,472 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 10:50:17,503 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 10:50:17,533 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 10:50:17,559 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 10:50:22,683 [INFO] Sesion iniciada
+2026-12-22 10:50:22,684 [INFO] Navegando al informe general...
+2026-12-22 10:50:22,684 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 10:50:23,114 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 10:50:25,114 [INFO] Buscando: 'Avanzada'
+2026-12-22 10:50:25,528 [INFO] OK -> 'Avanzada'
+2026-12-22 10:50:27,528 [INFO] Buscando: 'Informe General'
+2026-12-22 10:50:28,020 [INFO] OK -> 'Informe General'
+2026-12-22 10:50:31,020 [INFO] Ventana de Informe General abierta
+2026-12-22 10:50:33,032 [INFO] Seteando fechas: 2026-04-09 a 2026-04-23
+2026-12-22 10:50:38,226 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 10:51:26,228 [INFO] Buscando boton de descarga...
+2026-12-22 10:51:27,074 [INFO] Descarga iniciada
+2026-12-22 10:51:27,074 [INFO] Esperando descarga...
+2026-12-22 10:51:52,112 [INFO] Descargado: Informe_General.csv
+2026-12-22 10:51:58,475 [INFO] Filtradas 26344 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 10:51:58,483 [INFO] Filtradas 1725 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 10:51:58,499 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 10:52:00,835 [INFO] Filtradas 26344 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 10:52:00,845 [INFO] Filtradas 1725 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 10:52:00,855 [INFO] Procesando 5599 filas del CSV
+2026-12-22 10:52:00,855 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 10:52:02,334 [INFO] Tabla informe_guias_tms lista
+2026-12-22 10:52:02,631 [INFO] Enviando 5599 filas en 6 lotes de 1000...
+2026-12-22 10:52:05,087 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 10:52:06,885 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 10:52:08,784 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 10:52:13,585 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 10:52:15,775 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 10:52:16,985 [INFO] Lote 6/6 completado (599 filas)
+2026-12-22 10:52:21,889 [INFO] Procesadas 5599 filas en 6 lotes
+2026-12-22 10:52:21,890 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16462
+2026-12-22 10:52:21,895 [INFO] Trozo 2 OK: 5586 guias con hora, 3667 horas corregidas (acumulado: 9503)
+2026-12-22 10:52:21,895 [INFO] == Trozo 3/19: 2026-04-24 a 2026-05-08 ==============================
+2026-12-22 10:52:23,256 [INFO] Iniciando sesion en el TMS...
+2026-12-22 10:52:29,252 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 10:52:29,284 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 10:52:29,311 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 10:52:29,337 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 10:52:34,491 [INFO] Sesion iniciada
+2026-12-22 10:52:34,491 [INFO] Navegando al informe general...
+2026-12-22 10:52:34,491 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 10:52:34,892 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 10:52:36,892 [INFO] Buscando: 'Avanzada'
+2026-12-22 10:52:37,309 [INFO] OK -> 'Avanzada'
+2026-12-22 10:52:39,309 [INFO] Buscando: 'Informe General'
+2026-12-22 10:52:39,774 [INFO] OK -> 'Informe General'
+2026-12-22 10:52:42,775 [INFO] Ventana de Informe General abierta
+2026-12-22 10:52:44,785 [INFO] Seteando fechas: 2026-04-24 a 2026-05-08
+2026-12-22 10:52:51,016 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 10:53:39,017 [INFO] Buscando boton de descarga...
+2026-12-22 10:53:39,883 [INFO] Descarga iniciada
+2026-12-22 10:53:39,883 [INFO] Esperando descarga...
+2026-12-22 10:58:02,295 [INFO] Descargado: Informe_General.csv
+2026-12-22 10:58:14,402 [INFO] Filtradas 276297 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 10:58:14,428 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 10:58:21,780 [INFO] Filtradas 276297 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 10:58:21,799 [INFO] Procesando 5615 filas del CSV
+2026-12-22 10:58:21,799 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 10:58:23,912 [INFO] Tabla informe_guias_tms lista
+2026-12-22 10:58:24,209 [INFO] Enviando 5615 filas en 6 lotes de 1000...
+2026-12-22 10:58:28,117 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 10:58:30,316 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 10:58:32,311 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 10:58:34,316 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 10:58:40,623 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 10:58:42,815 [INFO] Lote 6/6 completado (615 filas)
+2026-12-22 10:58:46,530 [INFO] Procesadas 5615 filas en 6 lotes
+2026-12-22 10:58:46,530 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16462
+2026-12-22 10:58:46,539 [INFO] Trozo 3 OK: 5563 guias con hora, 5563 horas corregidas (acumulado: 15066)
+2026-12-22 10:58:46,539 [INFO] == Trozo 4/19: 2026-05-09 a 2026-05-23 ==============================
+2026-12-22 10:58:48,057 [INFO] Iniciando sesion en el TMS...
+2026-12-22 10:58:54,008 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 10:58:54,038 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 10:58:54,063 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 10:58:54,089 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 10:58:59,145 [INFO] Sesion iniciada
+2026-12-22 10:58:59,145 [INFO] Navegando al informe general...
+2026-12-22 10:58:59,146 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 10:58:59,561 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 10:59:01,562 [INFO] Buscando: 'Avanzada'
+2026-12-22 10:59:02,008 [INFO] OK -> 'Avanzada'
+2026-12-22 10:59:04,008 [INFO] Buscando: 'Informe General'
+2026-12-22 10:59:04,493 [INFO] OK -> 'Informe General'
+2026-12-22 10:59:07,493 [INFO] Ventana de Informe General abierta
+2026-12-22 10:59:09,505 [INFO] Seteando fechas: 2026-05-09 a 2026-05-23
+2026-12-22 10:59:15,380 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:00:03,381 [INFO] Buscando boton de descarga...
+2026-12-22 11:00:04,233 [INFO] Descarga iniciada
+2026-12-22 11:00:04,233 [INFO] Esperando descarga...
+2026-12-22 11:00:38,283 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:00:44,583 [INFO] Filtradas 22084 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:00:44,590 [INFO] Filtradas 1183 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 11:00:44,607 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:00:46,869 [INFO] Filtradas 22084 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:00:46,877 [INFO] Filtradas 1183 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 11:00:46,885 [INFO] Procesando 4407 filas del CSV
+2026-12-22 11:00:46,885 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:00:48,210 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:00:48,478 [INFO] Enviando 4407 filas en 5 lotes de 1000...
+2026-12-22 11:00:51,746 [INFO] Lote 1/5 completado (1000 filas)
+2026-12-22 11:00:55,435 [INFO] Lote 2/5 completado (1000 filas)
+2026-12-22 11:00:59,147 [INFO] Lote 3/5 completado (1000 filas)
+2026-12-22 11:01:02,527 [INFO] Lote 4/5 completado (1000 filas)
+2026-12-22 11:01:03,728 [INFO] Lote 5/5 completado (407 filas)
+2026-12-22 11:01:07,442 [INFO] Procesadas 4407 filas en 5 lotes
+2026-12-22 11:01:07,443 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16462
+2026-12-22 11:01:07,449 [INFO] Trozo 4 OK: 4355 guias con hora, 4355 horas corregidas (acumulado: 19421)
+2026-12-22 11:01:07,449 [INFO] == Trozo 5/19: 2026-05-24 a 2026-06-07 ==============================
+2026-12-22 11:01:08,866 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:01:14,823 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:01:14,855 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:01:14,880 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:01:14,904 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:01:20,136 [INFO] Sesion iniciada
+2026-12-22 11:01:20,136 [INFO] Navegando al informe general...
+2026-12-22 11:01:20,136 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:01:20,533 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:01:22,534 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:01:22,961 [INFO] OK -> 'Avanzada'
+2026-12-22 11:01:24,962 [INFO] Buscando: 'Informe General'
+2026-12-22 11:01:25,429 [INFO] OK -> 'Informe General'
+2026-12-22 11:01:28,430 [INFO] Ventana de Informe General abierta
+2026-12-22 11:01:30,440 [INFO] Seteando fechas: 2026-05-24 a 2026-06-07
+2026-12-22 11:01:37,335 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:02:25,336 [INFO] Buscando boton de descarga...
+2026-12-22 11:02:26,186 [INFO] Descarga iniciada
+2026-12-22 11:02:26,186 [INFO] Esperando descarga...
+2026-12-22 11:02:47,219 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:02:53,030 [INFO] Filtradas 4767 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:02:53,060 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:02:55,091 [INFO] Filtradas 4767 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:02:55,112 [INFO] Procesando 5970 filas del CSV
+2026-12-22 11:02:55,112 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:02:56,548 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:02:56,861 [INFO] Enviando 5970 filas en 6 lotes de 1000...
+2026-12-22 11:02:59,643 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 11:03:01,944 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 11:03:07,854 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 11:03:13,436 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 11:03:17,453 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 11:03:24,452 [INFO] Lote 6/6 completado (970 filas)
+2026-12-22 11:03:29,253 [INFO] Procesadas 5970 filas en 6 lotes
+2026-12-22 11:03:29,253 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16459
+2026-12-22 11:03:29,259 [INFO] Trozo 5 OK: 5952 guias con hora, 5952 horas corregidas (acumulado: 25373)
+2026-12-22 11:03:29,259 [INFO] == Trozo 6/19: 2026-06-08 a 2026-06-22 ==============================
+2026-12-22 11:03:30,582 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:03:36,637 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:03:36,666 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:03:36,692 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:03:36,717 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:03:40,465 [INFO] Sesion iniciada
+2026-12-22 11:03:40,465 [INFO] Navegando al informe general...
+2026-12-22 11:03:40,465 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:03:40,873 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:03:42,874 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:03:43,308 [INFO] OK -> 'Avanzada'
+2026-12-22 11:03:45,309 [INFO] Buscando: 'Informe General'
+2026-12-22 11:03:45,777 [INFO] OK -> 'Informe General'
+2026-12-22 11:03:48,778 [INFO] Ventana de Informe General abierta
+2026-12-22 11:03:50,789 [INFO] Seteando fechas: 2026-06-08 a 2026-06-22
+2026-12-22 11:03:56,915 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:04:44,916 [INFO] Buscando boton de descarga...
+2026-12-22 11:04:45,773 [INFO] Descarga iniciada
+2026-12-22 11:04:45,773 [INFO] Esperando descarga...
+2026-12-22 11:05:21,829 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:05:28,342 [INFO] Filtradas 34087 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:05:28,350 [INFO] Filtradas 786 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 11:05:28,365 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:05:30,714 [INFO] Filtradas 34087 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:05:30,720 [INFO] Filtradas 786 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 11:05:30,728 [INFO] Procesando 4608 filas del CSV
+2026-12-22 11:05:30,728 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:05:32,499 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:05:32,776 [INFO] Enviando 4608 filas en 5 lotes de 1000...
+2026-12-22 11:05:35,565 [INFO] Lote 1/5 completado (1000 filas)
+2026-12-22 11:05:38,567 [INFO] Lote 2/5 completado (1000 filas)
+2026-12-22 11:05:42,855 [INFO] Lote 3/5 completado (1000 filas)
+2026-12-22 11:05:45,654 [INFO] Lote 4/5 completado (1000 filas)
+2026-12-22 11:05:46,858 [INFO] Lote 5/5 completado (608 filas)
+2026-12-22 11:05:51,366 [INFO] Procesadas 4608 filas en 5 lotes
+2026-12-22 11:05:51,366 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16459
+2026-12-22 11:05:51,371 [INFO] Trozo 6 OK: 4572 guias con hora, 4572 horas corregidas (acumulado: 29945)
+2026-12-22 11:05:51,371 [INFO] == Trozo 7/19: 2026-06-23 a 2026-07-07 ==============================
+2026-12-22 11:05:53,092 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:05:58,998 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:05:59,030 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:05:59,055 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:05:59,080 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:06:02,821 [INFO] Sesion iniciada
+2026-12-22 11:06:02,821 [INFO] Navegando al informe general...
+2026-12-22 11:06:02,821 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:06:03,222 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:06:05,222 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:06:05,638 [INFO] OK -> 'Avanzada'
+2026-12-22 11:06:07,639 [INFO] Buscando: 'Informe General'
+2026-12-22 11:06:08,122 [INFO] OK -> 'Informe General'
+2026-12-22 11:06:11,123 [INFO] Ventana de Informe General abierta
+2026-12-22 11:06:13,135 [INFO] Seteando fechas: 2026-06-23 a 2026-07-07
+2026-12-22 11:06:19,341 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:07:07,342 [INFO] Buscando boton de descarga...
+2026-12-22 11:07:08,197 [INFO] Descarga iniciada
+2026-12-22 11:07:08,197 [INFO] Esperando descarga...
+2026-12-22 11:07:31,234 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:07:37,610 [INFO] Filtradas 30355 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:07:37,617 [INFO] Filtradas 392 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 11:07:37,632 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:07:40,032 [INFO] Filtradas 30355 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:07:40,039 [INFO] Filtradas 392 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 11:07:40,048 [INFO] Procesando 5153 filas del CSV
+2026-12-22 11:07:40,048 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:07:41,506 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:07:41,790 [INFO] Enviando 5153 filas en 6 lotes de 1000...
+2026-12-22 11:07:44,674 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 11:07:48,793 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 11:07:52,880 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 11:07:54,976 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 11:07:57,784 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 11:07:58,267 [INFO] Lote 6/6 completado (153 filas)
+2026-12-22 11:08:03,373 [INFO] Procesadas 5153 filas en 6 lotes
+2026-12-22 11:08:03,373 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16459
+2026-12-22 11:08:03,378 [INFO] Trozo 7 OK: 5121 guias con hora, 5121 horas corregidas (acumulado: 35066)
+2026-12-22 11:08:03,378 [INFO] == Trozo 8/19: 2026-07-08 a 2026-07-22 ==============================
+2026-12-22 11:08:04,708 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:08:10,618 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:08:10,650 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:08:10,676 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:08:10,701 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:08:14,441 [INFO] Sesion iniciada
+2026-12-22 11:08:14,442 [INFO] Navegando al informe general...
+2026-12-22 11:08:14,442 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:08:14,842 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:08:16,843 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:08:17,258 [INFO] OK -> 'Avanzada'
+2026-12-22 11:08:19,259 [INFO] Buscando: 'Informe General'
+2026-12-22 11:08:19,773 [INFO] OK -> 'Informe General'
+2026-12-22 11:08:22,775 [INFO] Ventana de Informe General abierta
+2026-12-22 11:08:24,785 [INFO] Seteando fechas: 2026-07-08 a 2026-07-22
+2026-12-22 11:08:31,331 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:09:19,332 [INFO] Buscando boton de descarga...
+2026-12-22 11:09:20,207 [INFO] Descarga iniciada
+2026-12-22 11:09:20,207 [INFO] Esperando descarga...
+2026-12-22 11:10:19,284 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:10:24,841 [INFO] Procesando 0 filas del CSV
+2026-12-22 11:10:24,841 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:10:26,317 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:10:26,411 [INFO] Enviando 0 filas en 0 lotes de 1000...
+2026-12-22 11:10:29,992 [INFO] Procesadas 0 filas en 0 lotes
+2026-12-22 11:10:29,993 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16459
+2026-12-22 11:10:29,993 [INFO] Trozo 8 OK: 0 guias con hora, 0 horas corregidas (acumulado: 35066)
+2026-12-22 11:10:29,993 [INFO] == Trozo 9/19: 2026-07-23 a 2026-08-06 ==============================
+2026-12-22 11:10:31,361 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:10:37,233 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:10:37,264 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:10:37,296 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:10:37,320 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:10:41,070 [INFO] Sesion iniciada
+2026-12-22 11:10:41,070 [INFO] Navegando al informe general...
+2026-12-22 11:10:41,070 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:10:41,473 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:10:43,474 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:10:43,903 [INFO] OK -> 'Avanzada'
+2026-12-22 11:10:45,903 [INFO] Buscando: 'Informe General'
+2026-12-22 11:10:46,395 [INFO] OK -> 'Informe General'
+2026-12-22 11:10:49,396 [INFO] Ventana de Informe General abierta
+2026-12-22 11:10:51,407 [INFO] Seteando fechas: 2026-07-23 a 2026-08-06
+2026-12-22 11:10:58,067 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:11:46,068 [INFO] Buscando boton de descarga...
+2026-12-22 11:11:46,917 [INFO] Descarga iniciada
+2026-12-22 11:11:46,917 [INFO] Esperando descarga...
+2026-12-22 11:12:35,989 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:12:43,085 [INFO] Filtradas 60835 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:12:43,109 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:12:46,061 [INFO] Filtradas 60835 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:12:46,084 [INFO] Procesando 6417 filas del CSV
+2026-12-22 11:12:46,084 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:12:47,451 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:12:47,801 [INFO] Enviando 6417 filas en 7 lotes de 1000...
+2026-12-22 11:12:51,424 [INFO] Lote 1/7 completado (1000 filas)
+2026-12-22 11:12:54,299 [INFO] Lote 2/7 completado (1000 filas)
+2026-12-22 11:12:58,700 [INFO] Lote 3/7 completado (1000 filas)
+2026-12-22 11:13:03,100 [INFO] Lote 4/7 completado (1000 filas)
+2026-12-22 11:13:12,018 [INFO] Lote 5/7 completado (1000 filas)
+2026-12-22 11:13:14,911 [INFO] Lote 6/7 completado (1000 filas)
+2026-12-22 11:13:16,202 [INFO] Lote 7/7 completado (417 filas)
+2026-12-22 11:13:29,111 [INFO] Procesadas 6417 filas en 7 lotes
+2026-12-22 11:13:29,111 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16459
+2026-12-22 11:13:29,119 [INFO] Trozo 9 OK: 6371 guias con hora, 0 horas corregidas (acumulado: 35066)
+2026-12-22 11:13:29,119 [INFO] == Trozo 10/19: 2026-08-07 a 2026-08-21 ==============================
+2026-12-22 11:13:30,492 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:13:36,414 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:13:36,445 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:13:36,471 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:13:36,496 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:13:40,273 [INFO] Sesion iniciada
+2026-12-22 11:13:40,273 [INFO] Navegando al informe general...
+2026-12-22 11:13:40,273 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:13:40,674 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:13:42,675 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:13:43,107 [INFO] OK -> 'Avanzada'
+2026-12-22 11:13:45,108 [INFO] Buscando: 'Informe General'
+2026-12-22 11:13:45,690 [INFO] OK -> 'Informe General'
+2026-12-22 11:13:48,690 [INFO] Ventana de Informe General abierta
+2026-12-22 11:13:50,702 [INFO] Seteando fechas: 2026-08-07 a 2026-08-21
+2026-12-22 11:13:57,675 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:14:45,676 [INFO] Buscando boton de descarga...
+2026-12-22 11:14:46,525 [INFO] Descarga iniciada
+2026-12-22 11:14:46,526 [INFO] Esperando descarga...
+2026-12-22 11:15:45,618 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:15:53,341 [INFO] Filtradas 89841 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:15:53,361 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:15:57,133 [INFO] Filtradas 89841 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:15:57,147 [INFO] Procesando 3749 filas del CSV
+2026-12-22 11:15:57,147 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:15:58,536 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:15:58,807 [INFO] Enviando 3749 filas en 4 lotes de 1000...
+2026-12-22 11:16:02,014 [INFO] Lote 1/4 completado (1000 filas)
+2026-12-22 11:16:05,427 [INFO] Lote 2/4 completado (1000 filas)
+2026-12-22 11:16:09,642 [INFO] Lote 3/4 completado (1000 filas)
+2026-12-22 11:16:11,625 [INFO] Lote 4/4 completado (749 filas)
+2026-12-22 11:16:14,620 [INFO] Procesadas 3749 filas en 4 lotes
+2026-12-22 11:16:14,620 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16459
+2026-12-22 11:16:14,625 [INFO] Trozo 10 OK: 3739 guias con hora, 3739 horas corregidas (acumulado: 38805)
+2026-12-22 11:16:14,625 [INFO] == Trozo 11/19: 2026-08-22 a 2026-09-05 ==============================
+2026-12-22 11:16:15,961 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:16:21,945 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:16:21,974 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:16:21,999 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:16:22,025 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:16:25,770 [INFO] Sesion iniciada
+2026-12-22 11:16:25,770 [INFO] Navegando al informe general...
+2026-12-22 11:16:25,770 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:16:26,187 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:16:28,188 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:16:28,621 [INFO] OK -> 'Avanzada'
+2026-12-22 11:16:30,622 [INFO] Buscando: 'Informe General'
+2026-12-22 11:16:31,144 [INFO] OK -> 'Informe General'
+2026-12-22 11:16:34,144 [INFO] Ventana de Informe General abierta
+2026-12-22 11:16:36,155 [INFO] Seteando fechas: 2026-08-22 a 2026-09-05
+2026-12-22 11:16:43,084 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:17:31,085 [INFO] Buscando boton de descarga...
+2026-12-22 11:17:31,930 [INFO] Descarga iniciada
+2026-12-22 11:17:31,930 [INFO] Esperando descarga...
+2026-12-22 11:17:56,967 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:18:03,400 [INFO] Filtradas 29768 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:18:03,426 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:18:05,738 [INFO] Filtradas 29768 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:18:05,759 [INFO] Procesando 6069 filas del CSV
+2026-12-22 11:18:05,759 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:18:07,123 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:18:07,441 [INFO] Enviando 6069 filas en 7 lotes de 1000...
+2026-12-22 11:18:09,533 [INFO] Lote 1/7 completado (1000 filas)
+2026-12-22 11:18:15,440 [INFO] Lote 2/7 completado (1000 filas)
+2026-12-22 11:18:18,552 [INFO] Lote 3/7 completado (1000 filas)
+2026-12-22 11:18:21,856 [INFO] Lote 4/7 completado (1000 filas)
+2026-12-22 11:18:23,327 [INFO] Lote 5/7 completado (1000 filas)
+2026-12-22 11:18:24,826 [INFO] Lote 6/7 completado (1000 filas)
+2026-12-22 11:18:25,114 [INFO] Lote 7/7 completado (69 filas)
+2026-12-22 11:18:29,347 [INFO] Procesadas 6069 filas en 7 lotes
+2026-12-22 11:18:29,347 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16458
+2026-12-22 11:18:29,354 [INFO] Trozo 11 OK: 6048 guias con hora, 6048 horas corregidas (acumulado: 44853)
+2026-12-22 11:18:29,354 [INFO] == Trozo 12/19: 2026-09-06 a 2026-09-20 ==============================
+2026-12-22 11:18:30,683 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:18:36,685 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:18:36,715 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:18:36,740 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:18:36,766 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:18:41,799 [INFO] Sesion iniciada
+2026-12-22 11:18:41,799 [INFO] Navegando al informe general...
+2026-12-22 11:18:41,799 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:18:42,199 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:18:44,199 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:18:44,610 [INFO] OK -> 'Avanzada'
+2026-12-22 11:18:46,611 [INFO] Buscando: 'Informe General'
+2026-12-22 11:18:47,076 [INFO] OK -> 'Informe General'
+2026-12-22 11:18:50,077 [INFO] Ventana de Informe General abierta
+2026-12-22 11:18:52,088 [INFO] Seteando fechas: 2026-09-06 a 2026-09-20
+2026-12-22 11:18:59,216 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:19:47,216 [INFO] Buscando boton de descarga...
+2026-12-22 11:19:48,061 [INFO] Descarga iniciada
+2026-12-22 11:19:48,061 [INFO] Esperando descarga...
+2026-12-22 11:20:32,129 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:20:38,697 [INFO] Filtradas 38940 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:20:38,721 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:20:41,405 [INFO] Filtradas 38940 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:20:41,427 [INFO] Procesando 5490 filas del CSV
+2026-12-22 11:20:41,427 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:20:42,839 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:20:43,125 [INFO] Enviando 5490 filas en 6 lotes de 1000...
+2026-12-22 11:20:45,138 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 11:20:46,892 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 11:20:48,644 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 11:20:50,036 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 11:20:51,644 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 11:20:52,447 [INFO] Lote 6/6 completado (490 filas)
+2026-12-22 11:20:56,045 [INFO] Procesadas 5490 filas en 6 lotes
+2026-12-22 11:20:56,046 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16433
+2026-12-22 11:20:56,050 [INFO] Trozo 12 OK: 5471 guias con hora, 5471 horas corregidas (acumulado: 50324)
+2026-12-22 11:20:56,050 [INFO] == Trozo 13/19: 2026-09-21 a 2026-10-05 ==============================
+2026-12-22 11:20:57,457 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:21:03,371 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:21:03,401 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:21:03,444 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:21:03,469 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:21:07,200 [INFO] Sesion iniciada
+2026-12-22 11:21:07,200 [INFO] Navegando al informe general...
+2026-12-22 11:21:07,200 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:21:07,598 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:21:09,599 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:21:10,029 [INFO] OK -> 'Avanzada'
+2026-12-22 11:21:12,029 [INFO] Buscando: 'Informe General'
+2026-12-22 11:21:12,525 [INFO] OK -> 'Informe General'
+2026-12-22 11:21:15,526 [INFO] Ventana de Informe General abierta
+2026-12-22 11:21:17,536 [INFO] Seteando fechas: 2026-09-21 a 2026-10-05
+2026-12-22 11:21:24,798 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:22:12,798 [INFO] Buscando boton de descarga...
+2026-12-22 11:22:13,636 [INFO] Descarga iniciada
+2026-12-22 11:22:13,636 [INFO] Esperando descarga...
+2026-12-22 11:22:43,685 [INFO] Descargado: Informe_General.csv
+2026-12-22 11:22:49,937 [INFO] Filtradas 25072 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:22:49,962 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:22:52,209 [INFO] Filtradas 25072 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 11:22:52,240 [INFO] Procesando 5581 filas del CSV
+2026-12-22 11:22:52,240 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 11:22:53,581 [INFO] Tabla informe_guias_tms lista
+2026-12-22 11:22:53,883 [INFO] Enviando 5581 filas en 6 lotes de 1000...
+2026-12-22 11:22:56,250 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 11:22:57,955 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 11:22:59,755 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 11:23:02,768 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 11:23:05,458 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 11:23:07,251 [INFO] Lote 6/6 completado (581 filas)
+2026-12-22 11:23:09,973 [INFO] Procesadas 5581 filas en 6 lotes
+2026-12-22 11:23:09,973 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16433
+2026-12-22 11:23:09,979 [INFO] Trozo 13 OK: 5539 guias con hora, 434 horas corregidas (acumulado: 50758)
+2026-12-22 11:23:09,979 [INFO] == Trozo 14/19: 2026-10-06 a 2026-10-20 ==============================
+2026-12-22 11:23:11,384 [INFO] Iniciando sesion en el TMS...
+2026-12-22 11:23:17,314 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 11:23:17,344 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 11:23:17,369 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 11:23:17,393 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 11:23:22,571 [INFO] Sesion iniciada
+2026-12-22 11:23:22,571 [INFO] Navegando al informe general...
+2026-12-22 11:23:22,571 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 11:23:22,971 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 11:23:24,972 [INFO] Buscando: 'Avanzada'
+2026-12-22 11:23:25,396 [INFO] OK -> 'Avanzada'
+2026-12-22 11:23:27,397 [INFO] Buscando: 'Informe General'
+2026-12-22 11:23:27,851 [INFO] OK -> 'Informe General'
+2026-12-22 11:23:30,852 [INFO] Ventana de Informe General abierta
+2026-12-22 11:23:32,861 [INFO] Seteando fechas: 2026-10-06 a 2026-10-20
+2026-12-22 11:23:40,019 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 11:24:28,020 [INFO] Buscando boton de descarga...
+2026-12-22 11:24:28,894 [INFO] Descarga iniciada
+2026-12-22 11:24:28,894 [INFO] Esperando descarga...
+2026-12-22 12:08:18,443 [INFO] BACKFILL hora_llegada 2026-10-06 -> 2026-12-22 en trozos de 15 dias (emision)
+2026-12-22 12:08:18,445 [INFO] == Trozo 1/6: 2026-10-06 a 2026-10-20 ==============================
+2026-12-22 12:08:20,575 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:08:26,634 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:08:26,664 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:08:26,687 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:08:26,713 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:08:30,449 [INFO] Sesion iniciada
+2026-12-22 12:08:30,450 [INFO] Navegando al informe general...
+2026-12-22 12:08:30,450 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:08:30,865 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:08:32,867 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:08:33,348 [INFO] OK -> 'Avanzada'
+2026-12-22 12:08:35,350 [INFO] Buscando: 'Informe General'
+2026-12-22 12:08:35,918 [INFO] OK -> 'Informe General'
+2026-12-22 12:08:38,919 [INFO] Ventana de Informe General abierta
+2026-12-22 12:08:40,950 [INFO] Seteando fechas: 2026-10-06 a 2026-10-20
+2026-12-22 12:08:48,316 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:09:36,316 [INFO] Buscando boton de descarga...
+2026-12-22 12:09:37,231 [INFO] Descarga iniciada
+2026-12-22 12:09:37,231 [INFO] Esperando descarga...
+2026-12-22 12:10:09,282 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:10:15,748 [INFO] Filtradas 31476 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:10:15,786 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:10:20,395 [INFO] Filtradas 31476 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:10:20,414 [INFO] Procesando 5055 filas del CSV
+2026-12-22 12:10:20,414 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:10:23,093 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:10:23,463 [INFO] Enviando 5055 filas en 6 lotes de 1000...
+2026-12-22 12:10:26,131 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 12:10:28,136 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 12:10:30,329 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 12:10:35,845 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 12:10:39,930 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 12:10:40,228 [INFO] Lote 6/6 completado (55 filas)
+2026-12-22 12:10:47,337 [INFO] Procesadas 5055 filas en 6 lotes
+2026-12-22 12:10:47,338 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16428
+2026-12-22 12:10:47,341 [INFO] Trozo 1 OK: 5034 guias con hora, 0 horas corregidas (acumulado: 0)
+2026-12-22 12:10:47,342 [INFO] == Trozo 2/6: 2026-10-21 a 2026-11-04 ==============================
+2026-12-22 12:10:49,060 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:10:54,983 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:10:55,020 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:10:55,057 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:10:55,106 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:10:58,927 [INFO] Sesion iniciada
+2026-12-22 12:10:58,928 [INFO] Navegando al informe general...
+2026-12-22 12:10:58,928 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:10:59,337 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:11:01,339 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:11:01,789 [INFO] OK -> 'Avanzada'
+2026-12-22 12:11:03,790 [INFO] Buscando: 'Informe General'
+2026-12-22 12:11:04,299 [INFO] OK -> 'Informe General'
+2026-12-22 12:11:07,300 [INFO] Ventana de Informe General abierta
+2026-12-22 12:11:09,312 [INFO] Seteando fechas: 2026-10-21 a 2026-11-04
+2026-12-22 12:11:16,966 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:12:04,968 [INFO] Buscando boton de descarga...
+2026-12-22 12:12:05,892 [INFO] Descarga iniciada
+2026-12-22 12:12:05,892 [INFO] Esperando descarga...
+2026-12-22 12:12:27,924 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:12:33,665 [INFO] Filtradas 6835 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:12:33,675 [INFO] Filtradas 1000 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 12:12:33,696 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:12:36,237 [INFO] Filtradas 6835 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:12:36,246 [INFO] Filtradas 1000 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 12:12:36,258 [INFO] Procesando 5529 filas del CSV
+2026-12-22 12:12:36,259 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:12:37,638 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:12:37,976 [INFO] Enviando 5529 filas en 6 lotes de 1000...
+2026-12-22 12:12:40,042 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 12:12:42,135 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 12:12:43,539 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 12:12:45,039 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 12:12:46,544 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 12:12:47,437 [INFO] Lote 6/6 completado (529 filas)
+2026-12-22 12:12:51,257 [INFO] Procesadas 5529 filas en 6 lotes
+2026-12-22 12:12:51,258 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16428
+2026-12-22 12:12:51,263 [INFO] Trozo 2 OK: 5470 guias con hora, 0 horas corregidas (acumulado: 0)
+2026-12-22 12:12:51,263 [INFO] == Trozo 3/6: 2026-11-05 a 2026-11-19 ==============================
+2026-12-22 12:12:52,960 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:12:58,886 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:12:58,921 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:12:58,960 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:12:58,989 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:13:04,111 [INFO] Sesion iniciada
+2026-12-22 12:13:04,112 [INFO] Navegando al informe general...
+2026-12-22 12:13:04,112 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:13:04,527 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:13:06,528 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:13:06,942 [INFO] OK -> 'Avanzada'
+2026-12-22 12:13:08,943 [INFO] Buscando: 'Informe General'
+2026-12-22 12:13:09,435 [INFO] OK -> 'Informe General'
+2026-12-22 12:13:12,437 [INFO] Ventana de Informe General abierta
+2026-12-22 12:13:14,449 [INFO] Seteando fechas: 2026-11-05 a 2026-11-19
+2026-12-22 12:13:22,057 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:14:08,132 [INFO] Buscando boton de descarga...
+2026-12-22 12:14:09,017 [INFO] Descarga iniciada
+2026-12-22 12:14:09,018 [INFO] Esperando descarga...
+2026-12-22 12:14:23,038 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:14:28,568 [INFO] Filtradas 4496 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:14:28,573 [INFO] Filtradas 329 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 12:14:28,586 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:14:30,221 [INFO] Filtradas 4496 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:14:30,227 [INFO] Filtradas 329 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 12:14:30,234 [INFO] Procesando 2711 filas del CSV
+2026-12-22 12:14:30,234 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:14:32,069 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:14:32,304 [INFO] Enviando 2711 filas en 3 lotes de 1000...
+2026-12-22 12:14:36,022 [INFO] Lote 1/3 completado (1000 filas)
+2026-12-22 12:14:38,427 [INFO] Lote 2/3 completado (1000 filas)
+2026-12-22 12:14:40,221 [INFO] Lote 3/3 completado (711 filas)
+2026-12-22 12:14:43,434 [INFO] Procesadas 2711 filas en 3 lotes
+2026-12-22 12:14:43,434 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16428
+2026-12-22 12:14:43,438 [INFO] Trozo 3 OK: 2686 guias con hora, 3 horas corregidas (acumulado: 3)
+2026-12-22 12:14:43,438 [INFO] == Trozo 4/6: 2026-11-20 a 2026-12-04 ==============================
+2026-12-22 12:14:45,037 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:14:50,959 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:14:50,993 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:14:51,022 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:14:51,051 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:14:56,209 [INFO] Sesion iniciada
+2026-12-22 12:14:56,209 [INFO] Navegando al informe general...
+2026-12-22 12:14:56,209 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:14:56,625 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:14:58,626 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:14:59,095 [INFO] OK -> 'Avanzada'
+2026-12-22 12:15:01,095 [INFO] Buscando: 'Informe General'
+2026-12-22 12:15:01,578 [INFO] OK -> 'Informe General'
+2026-12-22 12:15:04,578 [INFO] Ventana de Informe General abierta
+2026-12-22 12:15:06,589 [INFO] Seteando fechas: 2026-11-20 a 2026-12-04
+2026-12-22 12:15:14,103 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:16:02,104 [INFO] Buscando boton de descarga...
+2026-12-22 12:16:02,979 [INFO] Descarga iniciada
+2026-12-22 12:16:02,980 [INFO] Esperando descarga...
+2026-12-22 12:16:42,036 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:16:47,364 [INFO] Procesando 0 filas del CSV
+2026-12-22 12:16:47,365 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:16:49,214 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:16:49,311 [INFO] Enviando 0 filas en 0 lotes de 1000...
+2026-12-22 12:16:52,948 [INFO] Procesadas 0 filas en 0 lotes
+2026-12-22 12:16:52,948 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16428
+2026-12-22 12:16:52,949 [INFO] Trozo 4 OK: 0 guias con hora, 0 horas corregidas (acumulado: 3)
+2026-12-22 12:16:52,950 [INFO] == Trozo 5/6: 2026-12-05 a 2026-12-19 ==============================
+2026-12-22 12:16:54,582 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:17:00,485 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:17:00,519 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:17:00,548 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:17:00,574 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:17:05,632 [INFO] Sesion iniciada
+2026-12-22 12:17:05,633 [INFO] Navegando al informe general...
+2026-12-22 12:17:05,633 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:17:06,040 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:17:08,041 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:17:08,481 [INFO] OK -> 'Avanzada'
+2026-12-22 12:17:10,482 [INFO] Buscando: 'Informe General'
+2026-12-22 12:17:10,968 [INFO] OK -> 'Informe General'
+2026-12-22 12:17:13,969 [INFO] Ventana de Informe General abierta
+2026-12-22 12:17:15,981 [INFO] Seteando fechas: 2026-12-05 a 2026-12-19
+2026-12-22 12:17:24,062 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:18:12,063 [INFO] Buscando boton de descarga...
+2026-12-22 12:18:13,035 [INFO] Descarga iniciada
+2026-12-22 12:18:13,036 [INFO] Esperando descarga...
+2026-12-22 12:23:18,876 [WARNING] Trozo 5 intento 1 fallo: TimeoutException: Message: La descarga no se completo en el tiempo esperado
+
+2026-12-22 12:23:20,457 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:23:26,395 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:23:26,424 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:23:26,458 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:23:26,482 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:23:31,825 [INFO] Sesion iniciada
+2026-12-22 12:23:31,827 [INFO] Navegando al informe general...
+2026-12-22 12:23:31,827 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:23:32,287 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:23:34,289 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:23:34,719 [INFO] OK -> 'Avanzada'
+2026-12-22 12:23:36,720 [INFO] Buscando: 'Informe General'
+2026-12-22 12:23:37,184 [INFO] OK -> 'Informe General'
+2026-12-22 12:23:40,185 [INFO] Ventana de Informe General abierta
+2026-12-22 12:23:42,196 [INFO] Seteando fechas: 2026-12-05 a 2026-12-19
+2026-12-22 12:23:50,422 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:24:38,423 [INFO] Buscando boton de descarga...
+2026-12-22 12:24:39,393 [INFO] Descarga iniciada
+2026-12-22 12:24:39,394 [INFO] Esperando descarga...
+2026-12-22 12:26:34,562 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:26:42,664 [INFO] Filtradas 128340 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:26:42,679 [INFO] Filtradas 156 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 12:26:42,707 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:26:47,613 [INFO] Filtradas 128340 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:26:47,628 [INFO] Filtradas 156 guías de clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-22 12:26:47,646 [INFO] Procesando 14533 filas del CSV
+2026-12-22 12:26:47,647 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:26:49,182 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:26:49,812 [INFO] Enviando 14533 filas en 15 lotes de 1000...
+2026-12-22 12:26:54,000 [INFO] Lote 1/15 completado (1000 filas)
+2026-12-22 12:26:55,705 [INFO] Lote 2/15 completado (1000 filas)
+2026-12-22 12:26:57,506 [INFO] Lote 3/15 completado (1000 filas)
+2026-12-22 12:26:59,600 [INFO] Lote 4/15 completado (1000 filas)
+2026-12-22 12:27:01,295 [INFO] Lote 5/15 completado (1000 filas)
+2026-12-22 12:27:02,906 [INFO] Lote 6/15 completado (1000 filas)
+2026-12-22 12:27:04,502 [INFO] Lote 7/15 completado (1000 filas)
+2026-12-22 12:27:05,997 [INFO] Lote 8/15 completado (1000 filas)
+2026-12-22 12:27:07,694 [INFO] Lote 9/15 completado (1000 filas)
+2026-12-22 12:27:09,909 [INFO] Lote 10/15 completado (1000 filas)
+2026-12-22 12:27:11,907 [INFO] Lote 11/15 completado (1000 filas)
+2026-12-22 12:27:13,704 [INFO] Lote 12/15 completado (1000 filas)
+2026-12-22 12:27:15,310 [INFO] Lote 13/15 completado (1000 filas)
+2026-12-22 12:27:18,699 [INFO] Lote 14/15 completado (1000 filas)
+2026-12-22 12:27:20,119 [INFO] Lote 15/15 completado (533 filas)
+2026-12-22 12:27:24,602 [INFO] Procesadas 14533 filas en 15 lotes
+2026-12-22 12:27:24,602 [INFO] Total en tabla: 254077 | Pendientes de actualizar: 16356
+2026-12-22 12:27:24,612 [INFO] Trozo 5 OK: 14520 guias con hora, 3 horas corregidas (acumulado: 6)
+2026-12-22 12:27:24,623 [INFO] == Trozo 6/6: 2026-12-20 a 2026-12-22 ==============================
+2026-12-22 12:27:26,315 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:27:32,237 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:27:32,269 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:27:32,297 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:27:32,325 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:27:37,402 [INFO] Sesion iniciada
+2026-12-22 12:27:37,403 [INFO] Navegando al informe general...
+2026-12-22 12:27:37,403 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:27:37,837 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:27:39,838 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:27:40,260 [INFO] OK -> 'Avanzada'
+2026-12-22 12:27:42,261 [INFO] Buscando: 'Informe General'
+2026-12-22 12:27:42,711 [INFO] OK -> 'Informe General'
+2026-12-22 12:27:45,712 [INFO] Ventana de Informe General abierta
+2026-12-22 12:27:47,722 [INFO] Seteando fechas: 2026-12-20 a 2026-12-22
+2026-12-22 12:27:55,391 [INFO] Esperando 12 segundos (3 dias de rango)...
+2026-12-22 12:28:07,393 [INFO] Buscando boton de descarga...
+2026-12-22 12:28:08,061 [INFO] Descarga iniciada
+2026-12-22 12:28:08,061 [INFO] Esperando descarga...
+2026-12-22 12:28:16,076 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:28:22,087 [INFO] Filtradas 17830 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:28:22,097 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:28:23,271 [INFO] Filtradas 17830 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:28:23,275 [INFO] Procesando 373 filas del CSV
+2026-12-22 12:28:23,275 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:28:24,952 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:28:25,055 [INFO] Enviando 373 filas en 1 lotes de 1000...
+2026-12-22 12:28:26,306 [INFO] Lote 1/1 completado (373 filas)
+2026-12-22 12:28:30,518 [INFO] Procesadas 373 filas en 1 lotes
+2026-12-22 12:28:30,518 [INFO] Total en tabla: 254151 | Pendientes de actualizar: 16429
+2026-12-22 12:28:30,519 [INFO] Trozo 6 OK: 371 guias con hora, 0 horas corregidas (acumulado: 6)
+2026-12-22 12:28:30,520 [INFO] ==================================================
+2026-12-22 12:28:30,520 [INFO] BACKFILL TERMINADO: 6/6 trozos OK
+2026-12-22 12:28:30,520 [INFO] Horas corregidas en total: 6
+2026-12-22 12:28:30,520 [INFO] ==================================================
+2026-12-22 12:29:07,416 [INFO] BACKFILL hora_llegada 2026-01-01 -> 2026-03-24 en trozos de 15 dias (emision)
+2026-12-22 12:29:07,417 [INFO] == Trozo 1/6: 2026-01-01 a 2026-01-15 ==============================
+2026-12-22 12:29:09,115 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:29:15,051 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:29:15,084 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:29:15,110 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:29:15,136 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:29:18,877 [INFO] Sesion iniciada
+2026-12-22 12:29:18,877 [INFO] Navegando al informe general...
+2026-12-22 12:29:18,878 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:29:19,281 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:29:21,282 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:29:21,715 [INFO] OK -> 'Avanzada'
+2026-12-22 12:29:23,717 [INFO] Buscando: 'Informe General'
+2026-12-22 12:29:24,203 [INFO] OK -> 'Informe General'
+2026-12-22 12:29:27,204 [INFO] Ventana de Informe General abierta
+2026-12-22 12:29:29,214 [INFO] Seteando fechas: 2026-01-01 a 2026-01-15
+2026-12-22 12:29:33,881 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:30:21,882 [INFO] Buscando boton de descarga...
+2026-12-22 12:30:22,836 [INFO] Descarga iniciada
+2026-12-22 12:30:22,837 [INFO] Esperando descarga...
+2026-12-22 12:30:39,864 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:30:45,505 [INFO] Filtradas 4851 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:30:45,529 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:30:47,275 [INFO] Filtradas 4851 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:30:47,294 [INFO] Procesando 5052 filas del CSV
+2026-12-22 12:30:47,294 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:30:48,790 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:30:49,098 [INFO] Enviando 5052 filas en 6 lotes de 1000...
+2026-12-22 12:30:51,921 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 12:30:54,129 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 12:30:56,231 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 12:30:58,820 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 12:31:05,143 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 12:31:05,626 [INFO] Lote 6/6 completado (52 filas)
+2026-12-22 12:31:11,842 [INFO] Procesadas 5052 filas en 6 lotes
+2026-12-22 12:31:11,843 [INFO] Total en tabla: 254151 | Pendientes de actualizar: 16429
+2026-12-22 12:31:11,847 [INFO] Trozo 1 OK: 5047 guias con hora, 5047 horas corregidas (acumulado: 5047)
+2026-12-22 12:31:11,848 [INFO] == Trozo 2/6: 2026-01-16 a 2026-01-30 ==============================
+2026-12-22 12:31:13,588 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:31:19,505 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:31:19,538 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:31:19,563 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:31:19,590 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:31:23,348 [INFO] Sesion iniciada
+2026-12-22 12:31:23,349 [INFO] Navegando al informe general...
+2026-12-22 12:31:23,349 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:31:23,756 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:31:25,758 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:31:26,211 [INFO] OK -> 'Avanzada'
+2026-12-22 12:31:28,213 [INFO] Buscando: 'Informe General'
+2026-12-22 12:31:28,742 [INFO] OK -> 'Informe General'
+2026-12-22 12:31:31,744 [INFO] Ventana de Informe General abierta
+2026-12-22 12:31:33,756 [INFO] Seteando fechas: 2026-01-16 a 2026-01-30
+2026-12-22 12:31:38,376 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:32:26,377 [INFO] Buscando boton de descarga...
+2026-12-22 12:32:27,247 [INFO] Descarga iniciada
+2026-12-22 12:32:27,248 [INFO] Esperando descarga...
+2026-12-22 12:32:38,266 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:32:44,042 [INFO] Filtradas 4203 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:32:44,061 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:32:45,631 [INFO] Filtradas 4203 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:32:45,647 [INFO] Procesando 3916 filas del CSV
+2026-12-22 12:32:45,647 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:32:46,977 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:32:47,210 [INFO] Enviando 3916 filas en 4 lotes de 1000...
+2026-12-22 12:32:50,650 [INFO] Lote 1/4 completado (1000 filas)
+2026-12-22 12:32:53,023 [INFO] Lote 2/4 completado (1000 filas)
+2026-12-22 12:32:56,042 [INFO] Lote 3/4 completado (1000 filas)
+2026-12-22 12:32:59,725 [INFO] Lote 4/4 completado (916 filas)
+2026-12-22 12:33:08,335 [INFO] Procesadas 3916 filas en 4 lotes
+2026-12-22 12:33:08,335 [INFO] Total en tabla: 254151 | Pendientes de actualizar: 16429
+2026-12-22 12:33:08,340 [INFO] Trozo 2 OK: 3894 guias con hora, 3894 horas corregidas (acumulado: 8941)
+2026-12-22 12:33:08,341 [INFO] == Trozo 3/6: 2026-01-31 a 2026-02-14 ==============================
+2026-12-22 12:33:10,231 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:33:16,190 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:33:16,223 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:33:16,252 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:33:16,280 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:33:21,459 [INFO] Sesion iniciada
+2026-12-22 12:33:21,460 [INFO] Navegando al informe general...
+2026-12-22 12:33:21,461 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:33:21,973 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:33:23,975 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:33:24,389 [INFO] OK -> 'Avanzada'
+2026-12-22 12:33:26,389 [INFO] Buscando: 'Informe General'
+2026-12-22 12:33:26,913 [INFO] OK -> 'Informe General'
+2026-12-22 12:33:29,914 [INFO] Ventana de Informe General abierta
+2026-12-22 12:33:31,923 [INFO] Seteando fechas: 2026-01-31 a 2026-02-14
+2026-12-22 12:33:36,660 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:34:24,661 [INFO] Buscando boton de descarga...
+2026-12-22 12:34:25,591 [INFO] Descarga iniciada
+2026-12-22 12:34:25,592 [INFO] Esperando descarga...
+2026-12-22 12:34:40,615 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:34:46,374 [INFO] Filtradas 8247 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:34:46,402 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:34:48,209 [INFO] Filtradas 8247 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:34:48,230 [INFO] Procesando 5500 filas del CSV
+2026-12-22 12:34:48,230 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:34:49,686 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:34:50,000 [INFO] Enviando 5500 filas en 6 lotes de 1000...
+2026-12-22 12:34:54,036 [INFO] Lote 1/6 completado (1000 filas)
+2026-12-22 12:34:58,239 [INFO] Lote 2/6 completado (1000 filas)
+2026-12-22 12:35:00,739 [INFO] Lote 3/6 completado (1000 filas)
+2026-12-22 12:35:02,949 [INFO] Lote 4/6 completado (1000 filas)
+2026-12-22 12:35:05,456 [INFO] Lote 5/6 completado (1000 filas)
+2026-12-22 12:35:06,741 [INFO] Lote 6/6 completado (500 filas)
+2026-12-22 12:35:09,851 [INFO] Procesadas 5500 filas en 6 lotes
+2026-12-22 12:35:09,852 [INFO] Total en tabla: 254151 | Pendientes de actualizar: 16429
+2026-12-22 12:35:09,856 [INFO] Trozo 3 OK: 5480 guias con hora, 5480 horas corregidas (acumulado: 14421)
+2026-12-22 12:35:09,857 [INFO] == Trozo 4/6: 2026-02-15 a 2026-03-01 ==============================
+2026-12-22 12:35:11,523 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:35:17,407 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:35:17,438 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:35:17,466 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:35:17,492 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:35:22,722 [INFO] Sesion iniciada
+2026-12-22 12:35:22,722 [INFO] Navegando al informe general...
+2026-12-22 12:35:22,723 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:35:23,144 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:35:25,145 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:35:25,568 [INFO] OK -> 'Avanzada'
+2026-12-22 12:35:27,568 [INFO] Buscando: 'Informe General'
+2026-12-22 12:35:28,067 [INFO] OK -> 'Informe General'
+2026-12-22 12:35:31,069 [INFO] Ventana de Informe General abierta
+2026-12-22 12:35:33,078 [INFO] Seteando fechas: 2026-02-15 a 2026-03-01
+2026-12-22 12:35:37,692 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:36:25,694 [INFO] Buscando boton de descarga...
+2026-12-22 12:36:26,641 [INFO] Descarga iniciada
+2026-12-22 12:36:26,642 [INFO] Esperando descarga...
+2026-12-22 12:36:37,659 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:36:43,287 [INFO] Filtradas 7170 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:36:43,309 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:36:44,870 [INFO] Filtradas 7170 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:36:44,884 [INFO] Procesando 3731 filas del CSV
+2026-12-22 12:36:44,884 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:36:46,262 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:36:46,504 [INFO] Enviando 3731 filas en 4 lotes de 1000...
+2026-12-22 12:36:50,165 [INFO] Lote 1/4 completado (1000 filas)
+2026-12-22 12:36:52,455 [INFO] Lote 2/4 completado (1000 filas)
+2026-12-22 12:36:58,665 [INFO] Lote 3/4 completado (1000 filas)
+2026-12-22 12:37:00,953 [INFO] Lote 4/4 completado (731 filas)
+2026-12-22 12:37:03,655 [INFO] Procesadas 3731 filas en 4 lotes
+2026-12-22 12:37:03,655 [INFO] Total en tabla: 254151 | Pendientes de actualizar: 16429
+2026-12-22 12:37:03,659 [INFO] Trozo 4 OK: 3701 guias con hora, 3701 horas corregidas (acumulado: 18122)
+2026-12-22 12:37:03,659 [INFO] == Trozo 5/6: 2026-03-02 a 2026-03-16 ==============================
+2026-12-22 12:37:05,559 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:37:11,482 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:37:11,514 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:37:11,539 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:37:11,564 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:37:16,614 [INFO] Sesion iniciada
+2026-12-22 12:37:16,615 [INFO] Navegando al informe general...
+2026-12-22 12:37:16,615 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:37:17,110 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:37:19,111 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:37:19,545 [INFO] OK -> 'Avanzada'
+2026-12-22 12:37:21,546 [INFO] Buscando: 'Informe General'
+2026-12-22 12:37:22,041 [INFO] OK -> 'Informe General'
+2026-12-22 12:37:25,042 [INFO] Ventana de Informe General abierta
+2026-12-22 12:37:27,052 [INFO] Seteando fechas: 2026-03-02 a 2026-03-16
+2026-12-22 12:37:31,686 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-22 12:38:19,687 [INFO] Buscando boton de descarga...
+2026-12-22 12:38:20,629 [INFO] Descarga iniciada
+2026-12-22 12:38:20,629 [INFO] Esperando descarga...
+2026-12-22 12:39:08,696 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:39:14,656 [INFO] Filtradas 21689 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:39:14,689 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:39:17,117 [INFO] Filtradas 21689 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:39:17,138 [INFO] Procesando 6245 filas del CSV
+2026-12-22 12:39:17,139 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:39:18,581 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:39:18,915 [INFO] Enviando 6245 filas en 7 lotes de 1000...
+2026-12-22 12:39:22,285 [INFO] Lote 1/7 completado (1000 filas)
+2026-12-22 12:39:26,462 [INFO] Lote 2/7 completado (1000 filas)
+2026-12-22 12:39:30,591 [INFO] Lote 3/7 completado (1000 filas)
+2026-12-22 12:39:32,667 [INFO] Lote 4/7 completado (1000 filas)
+2026-12-22 12:39:34,677 [INFO] Lote 5/7 completado (1000 filas)
+2026-12-22 12:39:36,763 [INFO] Lote 6/7 completado (1000 filas)
+2026-12-22 12:39:37,265 [INFO] Lote 7/7 completado (245 filas)
+2026-12-22 12:39:40,186 [INFO] Procesadas 6245 filas en 7 lotes
+2026-12-22 12:39:40,186 [INFO] Total en tabla: 254151 | Pendientes de actualizar: 16427
+2026-12-22 12:39:40,192 [INFO] Trozo 5 OK: 6233 guias con hora, 6233 horas corregidas (acumulado: 24355)
+2026-12-22 12:39:40,192 [INFO] == Trozo 6/6: 2026-03-17 a 2026-03-24 ==============================
+2026-12-22 12:39:42,102 [INFO] Iniciando sesion en el TMS...
+2026-12-22 12:39:48,025 [INFO] Inputs encontrados en la pagina: 3
+2026-12-22 12:39:48,062 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-22 12:39:48,092 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-22 12:39:48,124 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-22 12:39:53,237 [INFO] Sesion iniciada
+2026-12-22 12:39:53,237 [INFO] Navegando al informe general...
+2026-12-22 12:39:53,237 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-22 12:39:53,664 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-22 12:39:55,665 [INFO] Buscando: 'Avanzada'
+2026-12-22 12:39:56,109 [INFO] OK -> 'Avanzada'
+2026-12-22 12:39:58,110 [INFO] Buscando: 'Informe General'
+2026-12-22 12:39:58,650 [INFO] OK -> 'Informe General'
+2026-12-22 12:40:01,651 [INFO] Ventana de Informe General abierta
+2026-12-22 12:40:03,662 [INFO] Seteando fechas: 2026-03-17 a 2026-03-24
+2026-12-22 12:40:08,496 [INFO] Esperando 27 segundos (8 dias de rango)...
+2026-12-22 12:40:35,497 [INFO] Buscando boton de descarga...
+2026-12-22 12:40:36,373 [INFO] Descarga iniciada
+2026-12-22 12:40:36,374 [INFO] Esperando descarga...
+2026-12-22 12:41:13,426 [INFO] Descargado: Informe_General.csv
+2026-12-22 12:41:20,063 [INFO] Filtradas 49269 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:41:20,078 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:41:22,606 [INFO] Filtradas 49269 guías de servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO INTERNO']
+2026-12-22 12:41:22,615 [INFO] Procesando 2118 filas del CSV
+2026-12-22 12:41:22,615 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' database='integra_db_vzhg'
+2026-12-22 12:41:24,038 [INFO] Tabla informe_guias_tms lista
+2026-12-22 12:41:24,214 [INFO] Enviando 2118 filas en 3 lotes de 1000...
+2026-12-22 12:41:30,900 [INFO] Lote 1/3 completado (1000 filas)
+2026-12-22 12:41:33,479 [INFO] Lote 2/3 completado (1000 filas)
+2026-12-22 12:41:34,285 [INFO] Lote 3/3 completado (118 filas)
+2026-12-22 12:41:37,790 [INFO] Procesadas 2118 filas en 3 lotes
+2026-12-22 12:41:37,790 [INFO] Total en tabla: 254151 | Pendientes de actualizar: 16426
+2026-12-22 12:41:37,794 [INFO] Trozo 6 OK: 2101 guias con hora, 2101 horas corregidas (acumulado: 26456)
+2026-12-22 12:41:37,794 [INFO] ==================================================
+2026-12-22 12:41:37,794 [INFO] BACKFILL TERMINADO: 6/6 trozos OK
+2026-12-22 12:41:37,795 [INFO] Horas corregidas en total: 26456
+2026-12-22 12:41:37,795 [INFO] ==================================================

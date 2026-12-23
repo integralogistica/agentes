@@ -1,0 +1,899 @@
+﻿BACKFILL 2026 ENE-AGO inicio 2026-12-18 15:50:55
+
+=== CHUNK 2026-01-01 a 2026-01-15 — 15:50:55 ===
+python : 2026-12-18 15:50:57,909 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 15:5...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 15:50:57,909 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 15:50:57,910 [INFO] Rango: 2026-01-01 a 2026-01-15
+2026-12-18 15:50:57,910 [INFO] ==================================================
+2026-12-18 15:50:57,924 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 15:50:57,925 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 15:51:02,650 [INFO] Iniciando sesion en el TMS...
+2026-12-18 15:51:08,675 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 15:51:08,906 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 15:51:08,949 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 15:51:08,990 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 15:51:14,659 [INFO] Sesion iniciada
+2026-12-18 15:51:14,659 [INFO] Navegando al informe general...
+2026-12-18 15:51:14,660 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 15:51:15,375 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 15:51:17,376 [INFO] Buscando: 'Avanzada'
+2026-12-18 15:51:17,829 [INFO] OK -> 'Avanzada'
+2026-12-18 15:51:19,830 [INFO] Buscando: 'Informe General'
+2026-12-18 15:51:20,417 [INFO] OK -> 'Informe General'
+2026-12-18 15:51:23,418 [INFO] Ventana de Informe General abierta
+2026-12-18 15:51:25,454 [INFO] Seteando fechas: 2026-01-01 a 2026-01-15
+2026-12-18 15:51:30,498 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 15:52:18,499 [INFO] Buscando boton de descarga...
+2026-12-18 15:52:19,619 [INFO] Descarga iniciada
+2026-12-18 15:52:19,619 [INFO] Esperando descarga...
+2026-12-18 15:52:19,622 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 15:52:25,007 [INFO] Navegador cerrado
+2026-12-18 15:52:25,007 [INFO] Guardando en PostgreSQL
+2026-12-18 15:52:25,007 [INFO] ==================================================
+2026-12-18 15:52:25,131 [INFO] Procesando 1254 filas del CSV
+2026-12-18 15:52:25,131 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 15:52:26,696 [INFO] Tabla informe_guias_tms lista
+2026-12-18 15:52:26,835 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 15:52:29,341 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 15:52:30,243 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 15:52:33,644 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 15:52:33,644 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16727
+2026-12-18 15:52:33,663 [INFO] ==================================================
+2026-12-18 15:52:33,663 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 15:52:33,663 [INFO] ==================================================
+2026-12-18 15:52:33,663 [INFO] Modo: MANUAL | Rango diario: 2026-01-01 a 2026-01-15
+2026-12-18 15:52:33,663 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 15:52:33,663 [INFO] Pendientes detectados al inicio: 16727
+2026-12-18 15:52:33,663 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 15:52:33,663 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-01-16 a 2026-01-31 — 15:52:33 ===
+python : 2026-12-18 15:52:36,560 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 15:5...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 15:52:36,560 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 15:52:36,560 [INFO] Rango: 2026-01-16 a 2026-01-31
+2026-12-18 15:52:36,560 [INFO] ==================================================
+2026-12-18 15:52:36,562 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 15:52:36,562 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 15:52:38,062 [INFO] Iniciando sesion en el TMS...
+2026-12-18 15:52:43,945 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 15:52:43,981 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 15:52:44,014 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 15:52:44,049 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 15:52:50,544 [INFO] Sesion iniciada
+2026-12-18 15:52:50,545 [INFO] Navegando al informe general...
+2026-12-18 15:52:50,545 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 15:52:51,126 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 15:52:53,126 [INFO] Buscando: 'Avanzada'
+2026-12-18 15:52:53,594 [INFO] OK -> 'Avanzada'
+2026-12-18 15:52:55,594 [INFO] Buscando: 'Informe General'
+2026-12-18 15:52:56,194 [INFO] OK -> 'Informe General'
+2026-12-18 15:52:59,195 [INFO] Ventana de Informe General abierta
+2026-12-18 15:53:01,210 [INFO] Seteando fechas: 2026-01-16 a 2026-01-31
+2026-12-18 15:53:06,011 [INFO] Esperando 51 segundos (16 dias de rango)...
+2026-12-18 15:53:57,011 [INFO] Buscando boton de descarga...
+2026-12-18 15:53:58,006 [INFO] Descarga iniciada
+2026-12-18 15:53:58,006 [INFO] Esperando descarga...
+2026-12-18 15:53:58,008 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 15:54:03,536 [INFO] Navegador cerrado
+2026-12-18 15:54:03,536 [INFO] Guardando en PostgreSQL
+2026-12-18 15:54:03,536 [INFO] ==================================================
+2026-12-18 15:54:03,639 [INFO] Procesando 1254 filas del CSV
+2026-12-18 15:54:03,639 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 15:54:05,136 [INFO] Tabla informe_guias_tms lista
+2026-12-18 15:54:05,300 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 15:54:07,455 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 15:54:07,965 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 15:54:11,547 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 15:54:11,547 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16727
+2026-12-18 15:54:11,548 [INFO] ==================================================
+2026-12-18 15:54:11,548 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 15:54:11,548 [INFO] ==================================================
+2026-12-18 15:54:11,548 [INFO] Modo: MANUAL | Rango diario: 2026-01-16 a 2026-01-31
+2026-12-18 15:54:11,548 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 15:54:11,548 [INFO] Pendientes detectados al inicio: 16727
+2026-12-18 15:54:11,549 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 15:54:11,549 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-02-01 a 2026-02-15 — 15:54:11 ===
+python : 2026-12-18 15:54:13,855 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 15:5...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 15:54:13,855 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 15:54:13,855 [INFO] Rango: 2026-02-01 a 2026-02-15
+2026-12-18 15:54:13,855 [INFO] ==================================================
+2026-12-18 15:54:13,856 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 15:54:13,856 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 15:54:15,647 [INFO] Iniciando sesion en el TMS...
+2026-12-18 15:54:21,572 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 15:54:21,619 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 15:54:21,656 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 15:54:21,692 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 15:54:27,200 [INFO] Sesion iniciada
+2026-12-18 15:54:27,201 [INFO] Navegando al informe general...
+2026-12-18 15:54:27,201 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 15:54:27,682 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 15:54:29,683 [INFO] Buscando: 'Avanzada'
+2026-12-18 15:54:30,099 [INFO] OK -> 'Avanzada'
+2026-12-18 15:54:32,100 [INFO] Buscando: 'Informe General'
+2026-12-18 15:54:32,611 [INFO] OK -> 'Informe General'
+2026-12-18 15:54:35,612 [INFO] Ventana de Informe General abierta
+2026-12-18 15:54:37,630 [INFO] Seteando fechas: 2026-02-01 a 2026-02-15
+2026-12-18 15:54:42,313 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 15:55:30,314 [INFO] Buscando boton de descarga...
+2026-12-18 15:55:31,257 [INFO] Descarga iniciada
+2026-12-18 15:55:31,257 [INFO] Esperando descarga...
+2026-12-18 15:55:31,260 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 15:55:36,693 [INFO] Navegador cerrado
+2026-12-18 15:55:36,693 [INFO] Guardando en PostgreSQL
+2026-12-18 15:55:36,693 [INFO] ==================================================
+2026-12-18 15:55:36,795 [INFO] Procesando 1254 filas del CSV
+2026-12-18 15:55:36,795 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 15:55:38,231 [INFO] Tabla informe_guias_tms lista
+2026-12-18 15:55:38,370 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 15:55:40,951 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 15:55:41,552 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 15:55:43,855 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 15:55:43,855 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16727
+2026-12-18 15:55:43,856 [INFO] ==================================================
+2026-12-18 15:55:43,857 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 15:55:43,857 [INFO] ==================================================
+2026-12-18 15:55:43,857 [INFO] Modo: MANUAL | Rango diario: 2026-02-01 a 2026-02-15
+2026-12-18 15:55:43,857 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 15:55:43,857 [INFO] Pendientes detectados al inicio: 16727
+2026-12-18 15:55:43,857 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 15:55:43,857 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-02-16 a 2026-02-28 — 15:55:44 ===
+python : 2026-12-18 15:55:46,664 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 15:5...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 15:55:46,664 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 15:55:46,664 [INFO] Rango: 2026-02-16 a 2026-02-28
+2026-12-18 15:55:46,664 [INFO] ==================================================
+2026-12-18 15:55:46,665 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 15:55:46,665 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 15:55:48,121 [INFO] Iniciando sesion en el TMS...
+2026-12-18 15:55:54,023 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 15:55:54,055 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 15:55:54,079 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 15:55:54,104 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 15:55:57,835 [INFO] Sesion iniciada
+2026-12-18 15:55:57,835 [INFO] Navegando al informe general...
+2026-12-18 15:55:57,835 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 15:55:58,233 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 15:56:00,234 [INFO] Buscando: 'Avanzada'
+2026-12-18 15:56:00,970 [INFO] OK -> 'Avanzada'
+2026-12-18 15:56:02,972 [INFO] Buscando: 'Informe General'
+2026-12-18 15:56:04,255 [INFO] OK -> 'Informe General'
+2026-12-18 15:56:07,256 [INFO] Ventana de Informe General abierta
+2026-12-18 15:56:09,278 [INFO] Seteando fechas: 2026-02-16 a 2026-02-28
+2026-12-18 15:56:14,014 [INFO] Esperando 42 segundos (13 dias de rango)...
+2026-12-18 15:56:56,015 [INFO] Buscando boton de descarga...
+2026-12-18 15:56:57,012 [INFO] Descarga iniciada
+2026-12-18 15:56:57,012 [INFO] Esperando descarga...
+2026-12-18 15:56:57,015 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 15:57:02,528 [INFO] Navegador cerrado
+2026-12-18 15:57:02,529 [INFO] Guardando en PostgreSQL
+2026-12-18 15:57:02,529 [INFO] ==================================================
+2026-12-18 15:57:02,611 [INFO] Procesando 1254 filas del CSV
+2026-12-18 15:57:02,611 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 15:57:04,177 [INFO] Tabla informe_guias_tms lista
+2026-12-18 15:57:04,331 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 15:57:06,564 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 15:57:07,168 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 15:57:09,487 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 15:57:09,487 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16727
+2026-12-18 15:57:09,488 [INFO] ==================================================
+2026-12-18 15:57:09,488 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 15:57:09,488 [INFO] ==================================================
+2026-12-18 15:57:09,488 [INFO] Modo: MANUAL | Rango diario: 2026-02-16 a 2026-02-28
+2026-12-18 15:57:09,489 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 15:57:09,489 [INFO] Pendientes detectados al inicio: 16727
+2026-12-18 15:57:09,489 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 15:57:09,489 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-03-01 a 2026-03-15 — 15:57:09 ===
+python : 2026-12-18 15:57:11,871 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 15:5...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 15:57:11,871 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 15:57:11,871 [INFO] Rango: 2026-03-01 a 2026-03-15
+2026-12-18 15:57:11,871 [INFO] ==================================================
+2026-12-18 15:57:11,872 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 15:57:11,872 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 15:57:13,506 [INFO] Iniciando sesion en el TMS...
+2026-12-18 15:57:19,430 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 15:57:19,474 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 15:57:19,505 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 15:57:19,538 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 15:57:25,075 [INFO] Sesion iniciada
+2026-12-18 15:57:25,075 [INFO] Navegando al informe general...
+2026-12-18 15:57:25,075 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 15:57:25,565 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 15:57:27,566 [INFO] Buscando: 'Avanzada'
+2026-12-18 15:57:27,972 [INFO] OK -> 'Avanzada'
+2026-12-18 15:57:29,972 [INFO] Buscando: 'Informe General'
+2026-12-18 15:57:30,485 [INFO] OK -> 'Informe General'
+2026-12-18 15:57:33,486 [INFO] Ventana de Informe General abierta
+2026-12-18 15:57:35,498 [INFO] Seteando fechas: 2026-03-01 a 2026-03-15
+2026-12-18 15:57:40,325 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 15:58:28,326 [INFO] Buscando boton de descarga...
+2026-12-18 15:58:29,242 [INFO] Descarga iniciada
+2026-12-18 15:58:29,243 [INFO] Esperando descarga...
+2026-12-18 15:58:29,245 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 15:58:34,582 [INFO] Navegador cerrado
+2026-12-18 15:58:34,582 [INFO] Guardando en PostgreSQL
+2026-12-18 15:58:34,582 [INFO] ==================================================
+2026-12-18 15:58:34,666 [INFO] Procesando 1254 filas del CSV
+2026-12-18 15:58:34,666 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 15:58:36,090 [INFO] Tabla informe_guias_tms lista
+2026-12-18 15:58:36,226 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 15:58:38,474 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 15:58:38,975 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 15:58:41,690 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 15:58:41,690 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16727
+2026-12-18 15:58:41,691 [INFO] ==================================================
+2026-12-18 15:58:41,691 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 15:58:41,691 [INFO] ==================================================
+2026-12-18 15:58:41,691 [INFO] Modo: MANUAL | Rango diario: 2026-03-01 a 2026-03-15
+2026-12-18 15:58:41,691 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 15:58:41,692 [INFO] Pendientes detectados al inicio: 16727
+2026-12-18 15:58:41,692 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 15:58:41,692 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-03-16 a 2026-03-31 — 15:58:41 ===
+python : 2026-12-18 15:58:44,656 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 15:5...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 15:58:44,656 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 15:58:44,656 [INFO] Rango: 2026-03-16 a 2026-03-31
+2026-12-18 15:58:44,656 [INFO] ==================================================
+2026-12-18 15:58:44,657 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 15:58:44,657 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 15:58:46,325 [INFO] Iniciando sesion en el TMS...
+2026-12-18 15:58:52,424 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 15:58:52,459 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 15:58:52,485 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 15:58:52,509 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 15:58:58,121 [INFO] Sesion iniciada
+2026-12-18 15:58:58,121 [INFO] Navegando al informe general...
+2026-12-18 15:58:58,121 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 15:58:58,570 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 15:59:00,571 [INFO] Buscando: 'Avanzada'
+2026-12-18 15:59:00,976 [INFO] OK -> 'Avanzada'
+2026-12-18 15:59:02,976 [INFO] Buscando: 'Informe General'
+2026-12-18 15:59:03,452 [INFO] OK -> 'Informe General'
+2026-12-18 15:59:06,452 [INFO] Ventana de Informe General abierta
+2026-12-18 15:59:08,463 [INFO] Seteando fechas: 2026-03-16 a 2026-03-31
+2026-12-18 15:59:18,694 [INFO] Esperando 51 segundos (16 dias de rango)...
+2026-12-18 16:00:09,695 [INFO] Buscando boton de descarga...
+2026-12-18 16:00:10,592 [INFO] Descarga iniciada
+2026-12-18 16:00:10,592 [INFO] Esperando descarga...
+2026-12-18 16:00:10,595 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:00:15,923 [INFO] Navegador cerrado
+2026-12-18 16:00:15,923 [INFO] Guardando en PostgreSQL
+2026-12-18 16:00:15,923 [INFO] ==================================================
+2026-12-18 16:00:16,027 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:00:16,028 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:00:17,582 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:00:17,739 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:00:20,385 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:00:20,985 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:00:24,090 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:00:24,090 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16727
+2026-12-18 16:00:24,092 [INFO] ==================================================
+2026-12-18 16:00:24,092 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:00:24,092 [INFO] ==================================================
+2026-12-18 16:00:24,093 [INFO] Modo: MANUAL | Rango diario: 2026-03-16 a 2026-03-31
+2026-12-18 16:00:24,093 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:00:24,093 [INFO] Pendientes detectados al inicio: 16727
+2026-12-18 16:00:24,093 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:00:24,093 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-04-01 a 2026-04-15 — 16:00:24 ===
+python : 2026-12-18 16:00:26,451 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:0...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:00:26,451 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:00:26,451 [INFO] Rango: 2026-04-01 a 2026-04-15
+2026-12-18 16:00:26,451 [INFO] ==================================================
+2026-12-18 16:00:26,452 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:00:26,452 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:00:28,503 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:00:34,462 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:00:34,492 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:00:34,516 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:00:34,538 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:00:40,054 [INFO] Sesion iniciada
+2026-12-18 16:00:40,055 [INFO] Navegando al informe general...
+2026-12-18 16:00:40,056 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:00:40,586 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:00:42,586 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:00:42,975 [INFO] OK -> 'Avanzada'
+2026-12-18 16:00:44,976 [INFO] Buscando: 'Informe General'
+2026-12-18 16:00:45,469 [INFO] OK -> 'Informe General'
+2026-12-18 16:00:48,470 [INFO] Ventana de Informe General abierta
+2026-12-18 16:00:50,486 [INFO] Seteando fechas: 2026-04-01 a 2026-04-15
+2026-12-18 16:00:56,179 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 16:01:44,179 [INFO] Buscando boton de descarga...
+2026-12-18 16:01:45,098 [INFO] Descarga iniciada
+2026-12-18 16:01:45,098 [INFO] Esperando descarga...
+2026-12-18 16:01:45,101 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:01:50,475 [INFO] Navegador cerrado
+2026-12-18 16:01:50,475 [INFO] Guardando en PostgreSQL
+2026-12-18 16:01:50,475 [INFO] ==================================================
+2026-12-18 16:01:50,550 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:01:50,550 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:01:52,053 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:01:52,194 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:01:54,405 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:01:54,988 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:01:57,693 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:01:57,693 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16727
+2026-12-18 16:01:57,695 [INFO] ==================================================
+2026-12-18 16:01:57,695 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:01:57,695 [INFO] ==================================================
+2026-12-18 16:01:57,695 [INFO] Modo: MANUAL | Rango diario: 2026-04-01 a 2026-04-15
+2026-12-18 16:01:57,695 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:01:57,696 [INFO] Pendientes detectados al inicio: 16727
+2026-12-18 16:01:57,696 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:01:57,696 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-04-16 a 2026-04-30 — 16:01:57 ===
+python : 2026-12-18 16:02:00,664 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:0...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:02:00,664 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:02:00,664 [INFO] Rango: 2026-04-16 a 2026-04-30
+2026-12-18 16:02:00,664 [INFO] ==================================================
+2026-12-18 16:02:00,666 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:02:00,666 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:02:02,150 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:02:08,057 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:02:08,091 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:02:08,150 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:02:08,195 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:02:13,828 [INFO] Sesion iniciada
+2026-12-18 16:02:13,828 [INFO] Navegando al informe general...
+2026-12-18 16:02:13,828 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:02:14,314 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:02:16,314 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:02:16,719 [INFO] OK -> 'Avanzada'
+2026-12-18 16:02:18,720 [INFO] Buscando: 'Informe General'
+2026-12-18 16:02:19,244 [INFO] OK -> 'Informe General'
+2026-12-18 16:02:22,244 [INFO] Ventana de Informe General abierta
+2026-12-18 16:02:24,258 [INFO] Seteando fechas: 2026-04-16 a 2026-04-30
+2026-12-18 16:02:30,518 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 16:03:18,518 [INFO] Buscando boton de descarga...
+2026-12-18 16:03:19,642 [INFO] Descarga iniciada
+2026-12-18 16:03:19,642 [INFO] Esperando descarga...
+2026-12-18 16:03:19,645 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:03:25,508 [INFO] Navegador cerrado
+2026-12-18 16:03:25,508 [INFO] Guardando en PostgreSQL
+2026-12-18 16:03:25,508 [INFO] ==================================================
+2026-12-18 16:03:25,595 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:03:25,596 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:03:26,997 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:03:27,133 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:03:29,402 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:03:30,192 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:03:32,207 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:03:32,207 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:03:32,208 [INFO] ==================================================
+2026-12-18 16:03:32,209 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:03:32,209 [INFO] ==================================================
+2026-12-18 16:03:32,209 [INFO] Modo: MANUAL | Rango diario: 2026-04-16 a 2026-04-30
+2026-12-18 16:03:32,209 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:03:32,209 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:03:32,209 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:03:32,209 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-05-01 a 2026-05-15 — 16:03:32 ===
+python : 2026-12-18 16:03:34,179 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:0...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:03:34,179 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:03:34,179 [INFO] Rango: 2026-05-01 a 2026-05-15
+2026-12-18 16:03:34,179 [INFO] ==================================================
+2026-12-18 16:03:34,180 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:03:34,180 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:03:36,041 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:03:41,977 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:03:42,010 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:03:42,034 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:03:42,055 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:03:47,523 [INFO] Sesion iniciada
+2026-12-18 16:03:47,523 [INFO] Navegando al informe general...
+2026-12-18 16:03:47,523 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:03:47,979 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:03:49,980 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:03:50,376 [INFO] OK -> 'Avanzada'
+2026-12-18 16:03:52,377 [INFO] Buscando: 'Informe General'
+2026-12-18 16:03:52,961 [INFO] OK -> 'Informe General'
+2026-12-18 16:03:55,963 [INFO] Ventana de Informe General abierta
+2026-12-18 16:03:57,975 [INFO] Seteando fechas: 2026-05-01 a 2026-05-15
+2026-12-18 16:04:05,158 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 16:04:53,158 [INFO] Buscando boton de descarga...
+2026-12-18 16:04:54,121 [INFO] Descarga iniciada
+2026-12-18 16:04:54,122 [INFO] Esperando descarga...
+2026-12-18 16:04:54,125 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:04:59,485 [INFO] Navegador cerrado
+2026-12-18 16:04:59,486 [INFO] Guardando en PostgreSQL
+2026-12-18 16:04:59,486 [INFO] ==================================================
+2026-12-18 16:04:59,599 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:04:59,599 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:05:01,073 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:05:01,228 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:05:03,413 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:05:04,005 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:05:06,418 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:05:06,418 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:05:06,420 [INFO] ==================================================
+2026-12-18 16:05:06,420 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:05:06,420 [INFO] ==================================================
+2026-12-18 16:05:06,421 [INFO] Modo: MANUAL | Rango diario: 2026-05-01 a 2026-05-15
+2026-12-18 16:05:06,421 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:05:06,421 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:05:06,421 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:05:06,421 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-05-16 a 2026-05-31 — 16:05:06 ===
+python : 2026-12-18 16:05:09,524 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:0...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:05:09,524 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:05:09,524 [INFO] Rango: 2026-05-16 a 2026-05-31
+2026-12-18 16:05:09,524 [INFO] ==================================================
+2026-12-18 16:05:09,526 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:05:09,526 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:05:11,268 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:05:17,188 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:05:17,233 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:05:17,271 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:05:17,310 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:05:21,116 [INFO] Sesion iniciada
+2026-12-18 16:05:21,116 [INFO] Navegando al informe general...
+2026-12-18 16:05:21,116 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:05:21,546 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:05:23,547 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:05:24,147 [INFO] OK -> 'Avanzada'
+2026-12-18 16:05:26,148 [INFO] Buscando: 'Informe General'
+2026-12-18 16:05:26,721 [INFO] OK -> 'Informe General'
+2026-12-18 16:05:29,721 [INFO] Ventana de Informe General abierta
+2026-12-18 16:05:31,742 [INFO] Seteando fechas: 2026-05-16 a 2026-05-31
+2026-12-18 16:05:38,623 [INFO] Esperando 51 segundos (16 dias de rango)...
+2026-12-18 16:06:29,623 [INFO] Buscando boton de descarga...
+2026-12-18 16:06:30,567 [INFO] Descarga iniciada
+2026-12-18 16:06:30,568 [INFO] Esperando descarga...
+2026-12-18 16:06:30,570 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:06:35,854 [INFO] Navegador cerrado
+2026-12-18 16:06:35,854 [INFO] Guardando en PostgreSQL
+2026-12-18 16:06:35,854 [INFO] ==================================================
+2026-12-18 16:06:35,916 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:06:35,916 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:06:37,319 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:06:37,450 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:06:39,421 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:06:40,113 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:06:42,539 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:06:42,539 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:06:42,541 [INFO] ==================================================
+2026-12-18 16:06:42,541 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:06:42,541 [INFO] ==================================================
+2026-12-18 16:06:42,541 [INFO] Modo: MANUAL | Rango diario: 2026-05-16 a 2026-05-31
+2026-12-18 16:06:42,541 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:06:42,541 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:06:42,541 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:06:42,541 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-06-01 a 2026-06-15 — 16:06:42 ===
+python : 2026-12-18 16:06:44,742 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:0...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:06:44,742 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:06:44,742 [INFO] Rango: 2026-06-01 a 2026-06-15
+2026-12-18 16:06:44,742 [INFO] ==================================================
+2026-12-18 16:06:44,744 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:06:44,744 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:06:46,415 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:06:52,319 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:06:52,351 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:06:52,374 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:06:52,399 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:06:57,886 [INFO] Sesion iniciada
+2026-12-18 16:06:57,886 [INFO] Navegando al informe general...
+2026-12-18 16:06:57,886 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:06:58,314 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:07:00,315 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:07:00,714 [INFO] OK -> 'Avanzada'
+2026-12-18 16:07:02,715 [INFO] Buscando: 'Informe General'
+2026-12-18 16:07:03,207 [INFO] OK -> 'Informe General'
+2026-12-18 16:07:06,208 [INFO] Ventana de Informe General abierta
+2026-12-18 16:07:08,238 [INFO] Seteando fechas: 2026-06-01 a 2026-06-15
+2026-12-18 16:07:14,390 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 16:08:02,391 [INFO] Buscando boton de descarga...
+2026-12-18 16:08:03,703 [INFO] Descarga iniciada
+2026-12-18 16:08:03,703 [INFO] Esperando descarga...
+2026-12-18 16:08:03,707 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:08:09,543 [INFO] Navegador cerrado
+2026-12-18 16:08:09,543 [INFO] Guardando en PostgreSQL
+2026-12-18 16:08:09,543 [INFO] ==================================================
+2026-12-18 16:08:09,654 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:08:09,654 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:08:11,472 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:08:11,613 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:08:13,927 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:08:14,429 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:08:20,831 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:08:20,831 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:08:20,832 [INFO] ==================================================
+2026-12-18 16:08:20,832 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:08:20,832 [INFO] ==================================================
+2026-12-18 16:08:20,832 [INFO] Modo: MANUAL | Rango diario: 2026-06-01 a 2026-06-15
+2026-12-18 16:08:20,832 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:08:20,832 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:08:20,832 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:08:20,832 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-06-16 a 2026-06-30 — 16:08:20 ===
+python : 2026-12-18 16:08:22,732 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:0...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:08:22,732 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:08:22,732 [INFO] Rango: 2026-06-16 a 2026-06-30
+2026-12-18 16:08:22,732 [INFO] ==================================================
+2026-12-18 16:08:22,733 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:08:22,733 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:08:24,361 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:08:30,344 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:08:30,381 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:08:30,405 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:08:30,428 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:08:34,179 [INFO] Sesion iniciada
+2026-12-18 16:08:34,179 [INFO] Navegando al informe general...
+2026-12-18 16:08:34,179 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:08:34,626 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:08:36,626 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:08:37,070 [INFO] OK -> 'Avanzada'
+2026-12-18 16:08:39,070 [INFO] Buscando: 'Informe General'
+2026-12-18 16:08:39,620 [INFO] OK -> 'Informe General'
+2026-12-18 16:08:42,621 [INFO] Ventana de Informe General abierta
+2026-12-18 16:08:44,634 [INFO] Seteando fechas: 2026-06-16 a 2026-06-30
+2026-12-18 16:08:52,132 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 16:09:40,133 [INFO] Buscando boton de descarga...
+2026-12-18 16:09:41,011 [INFO] Descarga iniciada
+2026-12-18 16:09:41,011 [INFO] Esperando descarga...
+2026-12-18 16:09:41,015 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:09:46,300 [INFO] Navegador cerrado
+2026-12-18 16:09:46,300 [INFO] Guardando en PostgreSQL
+2026-12-18 16:09:46,300 [INFO] ==================================================
+2026-12-18 16:09:46,364 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:09:46,364 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:09:47,832 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:09:47,965 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:09:50,328 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:09:50,736 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:09:52,948 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:09:52,948 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:09:52,951 [INFO] ==================================================
+2026-12-18 16:09:52,951 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:09:52,951 [INFO] ==================================================
+2026-12-18 16:09:52,951 [INFO] Modo: MANUAL | Rango diario: 2026-06-16 a 2026-06-30
+2026-12-18 16:09:52,951 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:09:52,951 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:09:52,951 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:09:52,951 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-07-01 a 2026-07-15 — 16:09:53 ===
+python : 2026-12-18 16:09:55,123 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:0...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:09:55,123 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:09:55,123 [INFO] Rango: 2026-07-01 a 2026-07-15
+2026-12-18 16:09:55,123 [INFO] ==================================================
+2026-12-18 16:09:55,124 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:09:55,125 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:09:56,833 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:10:02,796 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:10:02,835 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:10:02,863 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:10:02,892 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:10:08,556 [INFO] Sesion iniciada
+2026-12-18 16:10:08,556 [INFO] Navegando al informe general...
+2026-12-18 16:10:08,556 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:10:09,117 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:10:11,118 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:10:11,531 [INFO] OK -> 'Avanzada'
+2026-12-18 16:10:13,532 [INFO] Buscando: 'Informe General'
+2026-12-18 16:10:14,055 [INFO] OK -> 'Informe General'
+2026-12-18 16:10:17,056 [INFO] Ventana de Informe General abierta
+2026-12-18 16:10:19,068 [INFO] Seteando fechas: 2026-07-01 a 2026-07-15
+2026-12-18 16:10:25,494 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 16:11:13,495 [INFO] Buscando boton de descarga...
+2026-12-18 16:11:14,383 [INFO] Descarga iniciada
+2026-12-18 16:11:14,383 [INFO] Esperando descarga...
+2026-12-18 16:11:14,385 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:11:19,670 [INFO] Navegador cerrado
+2026-12-18 16:11:19,670 [INFO] Guardando en PostgreSQL
+2026-12-18 16:11:19,670 [INFO] ==================================================
+2026-12-18 16:11:19,749 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:11:19,749 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:11:21,263 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:11:21,398 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:11:23,740 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:11:24,249 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:11:26,545 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:11:26,545 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:11:26,546 [INFO] ==================================================
+2026-12-18 16:11:26,546 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:11:26,546 [INFO] ==================================================
+2026-12-18 16:11:26,546 [INFO] Modo: MANUAL | Rango diario: 2026-07-01 a 2026-07-15
+2026-12-18 16:11:26,546 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:11:26,546 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:11:26,546 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:11:26,546 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-07-16 a 2026-07-31 — 16:11:26 ===
+python : 2026-12-18 16:11:29,409 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:1...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:11:29,409 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:11:29,409 [INFO] Rango: 2026-07-16 a 2026-07-31
+2026-12-18 16:11:29,409 [INFO] ==================================================
+2026-12-18 16:11:29,410 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:11:29,410 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:11:31,129 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:11:37,030 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:11:37,064 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:11:37,107 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:11:37,134 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:11:42,844 [INFO] Sesion iniciada
+2026-12-18 16:11:42,844 [INFO] Navegando al informe general...
+2026-12-18 16:11:42,844 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:11:43,288 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:11:45,288 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:11:45,693 [INFO] OK -> 'Avanzada'
+2026-12-18 16:11:47,694 [INFO] Buscando: 'Informe General'
+2026-12-18 16:11:48,194 [INFO] OK -> 'Informe General'
+2026-12-18 16:11:51,194 [INFO] Ventana de Informe General abierta
+2026-12-18 16:11:53,207 [INFO] Seteando fechas: 2026-07-16 a 2026-07-31
+2026-12-18 16:12:00,703 [INFO] Esperando 51 segundos (16 dias de rango)...
+2026-12-18 16:12:51,704 [INFO] Buscando boton de descarga...
+2026-12-18 16:12:52,830 [INFO] Descarga iniciada
+2026-12-18 16:12:52,831 [INFO] Esperando descarga...
+2026-12-18 16:12:52,833 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:12:58,423 [INFO] Navegador cerrado
+2026-12-18 16:12:58,423 [INFO] Guardando en PostgreSQL
+2026-12-18 16:12:58,424 [INFO] ==================================================
+2026-12-18 16:12:58,519 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:12:58,519 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:13:00,139 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:13:00,292 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:13:02,455 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:13:03,052 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:13:05,261 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:13:05,261 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:13:05,263 [INFO] ==================================================
+2026-12-18 16:13:05,263 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:13:05,263 [INFO] ==================================================
+2026-12-18 16:13:05,263 [INFO] Modo: MANUAL | Rango diario: 2026-07-16 a 2026-07-31
+2026-12-18 16:13:05,263 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:13:05,263 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:13:05,263 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:13:05,263 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-08-01 a 2026-08-15 — 16:13:05 ===
+python : 2026-12-18 16:13:07,786 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:1...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:13:07,786 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:13:07,786 [INFO] Rango: 2026-08-01 a 2026-08-15
+2026-12-18 16:13:07,787 [INFO] ==================================================
+2026-12-18 16:13:07,788 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:13:07,788 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:13:09,609 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:13:15,561 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:13:15,603 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:13:15,634 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:13:15,666 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:13:22,251 [INFO] Sesion iniciada
+2026-12-18 16:13:22,251 [INFO] Navegando al informe general...
+2026-12-18 16:13:22,251 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:13:23,368 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:13:25,368 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:13:25,858 [INFO] OK -> 'Avanzada'
+2026-12-18 16:13:27,859 [INFO] Buscando: 'Informe General'
+2026-12-18 16:13:28,501 [INFO] OK -> 'Informe General'
+2026-12-18 16:13:31,502 [INFO] Ventana de Informe General abierta
+2026-12-18 16:13:33,620 [INFO] Seteando fechas: 2026-08-01 a 2026-08-15
+2026-12-18 16:13:40,795 [INFO] Esperando 48 segundos (15 dias de rango)...
+2026-12-18 16:14:28,795 [INFO] Buscando boton de descarga...
+2026-12-18 16:14:29,810 [INFO] Descarga iniciada
+2026-12-18 16:14:29,810 [INFO] Esperando descarga...
+2026-12-18 16:14:29,814 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:14:35,668 [INFO] Navegador cerrado
+2026-12-18 16:14:35,668 [INFO] Guardando en PostgreSQL
+2026-12-18 16:14:35,668 [INFO] ==================================================
+2026-12-18 16:14:35,808 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:14:35,808 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:14:37,286 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:14:37,451 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:14:39,456 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:14:40,364 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:14:42,464 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:14:42,465 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:14:42,467 [INFO] ==================================================
+2026-12-18 16:14:42,467 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:14:42,467 [INFO] ==================================================
+2026-12-18 16:14:42,467 [INFO] Modo: MANUAL | Rango diario: 2026-08-01 a 2026-08-15
+2026-12-18 16:14:42,467 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:14:42,467 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:14:42,467 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:14:42,468 [INFO] ==================================================
+EXITCODE 0
+
+=== CHUNK 2026-08-16 a 2026-08-31 — 16:14:42 ===
+python : 2026-12-18 16:14:46,678 [INFO] ==================================================
+En línea: 1 Carácter: 1140
++ ... oding utf8; python descargar_reporte_tms.py $r[0] $r[1] *>> $log; "EX ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-18 16:1...===============:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-18 16:14:46,678 [INFO] Bot 001 - Informe General TMS [MANUAL]
+2026-12-18 16:14:46,678 [INFO] Rango: 2026-08-16 a 2026-08-31
+2026-12-18 16:14:46,678 [INFO] ==================================================
+2026-12-18 16:14:46,680 [INFO] Servicios excluidos: ['MENSAJERIA EXPRESA', 'PORTABILIDAD POSPAGO', 'PORTABILIDAD PREPAGO', 'CORREO 
+INTERNO']
+2026-12-18 16:14:46,680 [INFO] Clientes excluidos: ['GESTION DE RECAUDO Y RENTAS', 'FAMISANAR']
+2026-12-18 16:14:49,451 [INFO] Iniciando sesion en el TMS...
+2026-12-18 16:14:55,463 [INFO] Inputs encontrados en la pagina: 3
+2026-12-18 16:14:55,514 [INFO]   input[0]: type='text' name='web_usu' id='Gform7' placeholder=''
+2026-12-18 16:14:55,564 [INFO]   input[1]: type='password' name='web_pass' id='Gform5' placeholder=''
+2026-12-18 16:14:55,607 [INFO]   input[2]: type='submit' name='form8' id='Gform8' placeholder=''
+2026-12-18 16:14:59,592 [INFO] Sesion iniciada
+2026-12-18 16:14:59,593 [INFO] Navegando al informe general...
+2026-12-18 16:14:59,593 [INFO] Buscando: 'GESTION DE INFORMES'
+2026-12-18 16:15:00,049 [INFO] OK -> 'GESTION DE INFORMES'
+2026-12-18 16:15:02,051 [INFO] Buscando: 'Avanzada'
+2026-12-18 16:15:02,595 [INFO] OK -> 'Avanzada'
+2026-12-18 16:15:04,596 [INFO] Buscando: 'Informe General'
+2026-12-18 16:15:05,157 [INFO] OK -> 'Informe General'
+2026-12-18 16:15:08,158 [INFO] Ventana de Informe General abierta
+2026-12-18 16:15:10,174 [INFO] Seteando fechas: 2026-08-16 a 2026-08-31
+2026-12-18 16:15:18,007 [INFO] Esperando 51 segundos (16 dias de rango)...
+2026-12-18 16:16:09,008 [INFO] Buscando boton de descarga...
+2026-12-18 16:16:10,154 [INFO] Descarga iniciada
+2026-12-18 16:16:10,155 [INFO] Esperando descarga...
+2026-12-18 16:16:10,183 [INFO] Descargado: Informe_General (1).csv
+2026-12-18 16:16:16,483 [INFO] Navegador cerrado
+2026-12-18 16:16:16,484 [INFO] Guardando en PostgreSQL
+2026-12-18 16:16:16,484 [INFO] ==================================================
+2026-12-18 16:16:16,795 [INFO] Procesando 1254 filas del CSV
+2026-12-18 16:16:16,795 [INFO] Conectando a PostgreSQL: host='dpg-d6opt91aae7s73aevumg-a.ohio-postgres.render.com' port='5432' 
+database='integra_db_vzhg'
+2026-12-18 16:16:18,459 [INFO] Tabla informe_guias_tms lista
+2026-12-18 16:16:18,637 [INFO] Enviando 1254 filas en 2 lotes de 1000...
+2026-12-18 16:16:21,577 [INFO] Lote 1/2 completado (1000 filas)
+2026-12-18 16:16:22,177 [INFO] Lote 2/2 completado (254 filas)
+2026-12-18 16:16:25,476 [INFO] Procesadas 1254 filas en 2 lotes
+2026-12-18 16:16:25,476 [INFO] Total en tabla: 253163 | Pendientes de actualizar: 16725
+2026-12-18 16:16:25,479 [INFO] ==================================================
+2026-12-18 16:16:25,479 [INFO] RESUMEN DE LA CORRIDA
+2026-12-18 16:16:25,479 [INFO] ==================================================
+2026-12-18 16:16:25,479 [INFO] Modo: MANUAL | Rango diario: 2026-08-16 a 2026-08-31
+2026-12-18 16:16:25,479 [INFO] Descarga del dia: OK | 1254 guias del dia
+2026-12-18 16:16:25,479 [INFO] Pendientes detectados al inicio: 16725
+2026-12-18 16:16:25,479 [INFO] RESULTADO: ✅ COMPLETADO
+2026-12-18 16:16:25,479 [INFO] ==================================================
+EXITCODE 0
+
+BACKFILL TERMINADO 2026-12-18 16:16:25
